@@ -1,0 +1,262 @@
+/**
+ * Content model. Language-neutral data (slugs, icons, relationships) lives in
+ * `catalog.ts`; translated copy lives in `en/` and `zu/`. TypeScript enforces
+ * that every language provides copy for every service and area.
+ */
+
+export type Lang = 'en' | 'zu';
+export const LANGS: Lang[] = ['en', 'zu'];
+export const DEFAULT_LANG: Lang = 'en';
+export const HREFLANG: Record<Lang, string> = { en: 'en-ZA', zu: 'zu-ZA' };
+
+export type IconName =
+  | 'fibre'
+  | 'signal'
+  | 'cable'
+  | 'satellite'
+  | 'router'
+  | 'settings'
+  | 'camera'
+  | 'wrench'
+  | 'remote'
+  | 'laptop'
+  | 'antenna'
+  | 'battery'
+  | 'building'
+  | 'backup'
+  | 'mail'
+  | 'phone'
+  | 'whatsapp'
+  | 'pin'
+  | 'clock'
+  | 'check'
+  | 'shield'
+  | 'star'
+  | 'arrow'
+  | 'search';
+
+export type ServiceCategory = 'connectivity' | 'networking' | 'security' | 'support';
+
+export interface Faq {
+  q: string;
+  a: string;
+}
+
+export interface Feature {
+  title: string;
+  text: string;
+}
+
+/** Translated copy for one service. */
+export interface ServiceCopy {
+  name: string;
+  /** One-line card summary (≈ 120 chars). */
+  summary: string;
+  /** <title>, ≈ 50–60 chars. Location keyword near the front. */
+  metaTitle: string;
+  /** Meta description, ≈ 140–160 chars, includes a call to action. */
+  metaDescription: string;
+  h1: string;
+  intro: string[];
+  features: Feature[];
+  /** "Ideal for" bullets (who needs this). */
+  idealFor: string[];
+  faqs: Faq[];
+}
+
+/** Translated copy for one area. Must be unique per area to avoid thin/doorway pages. */
+export interface AreaCopy {
+  /** Unique paragraph(s) about IT/connectivity needs in this specific place. */
+  intro: string[];
+  /** Short line used on cards and in the areas list. */
+  summary: string;
+}
+
+export interface UiCopy {
+  nav: { home: string; services: string; areas: string; about: string; faq: string; contact: string };
+  cta: {
+    call: string;
+    /** Button label that includes the number, e.g. "Call 039 000 0000". */
+    callNumber: (phone: string) => string;
+    whatsapp: string;
+    quote: string;
+    email: string;
+    viewService: string;
+    allServices: string;
+    allAreas: string;
+    learnMore: string;
+  };
+  common: {
+    skipToContent: string;
+    languageName: string;
+    switchLanguage: string;
+    breadcrumbHome: string;
+    faqHeading: string;
+    idealFor: string;
+    whatWeDo: string;
+    relatedServices: string;
+    areasWeServe: string;
+    popularIn: (town: string) => string;
+    nearbyAreas: string;
+    allServicesIn: (town: string) => string;
+    contactHeading: string;
+    hours: string;
+    closed: string;
+    days: Record<string, string>;
+    followUs: string;
+    serviceAreaNote: string;
+    rights: string;
+    privacy: string;
+    approxDistance: (km: number) => string;
+    /** Keyword anchor text for area links, e.g. "IT technician Margate". */
+    areaLink: (town: string) => string;
+    /** Shown instead of a distance for the home-base town. */
+    baseLabel: string;
+    callOutHeading: string;
+    ctaBandTitle: string;
+    ctaBandText: string;
+    menu: string;
+    close: string;
+  };
+  categories: Record<ServiceCategory, string>;
+  regions: Record<'south' | 'north' | 'inland' | 'district', string>;
+  form: {
+    heading: string;
+    intro: string;
+    name: string;
+    phone: string;
+    email: string;
+    area: string;
+    service: string;
+    message: string;
+    consent: string;
+    submit: string;
+    sending: string;
+    success: string;
+    error: string;
+    selectPlaceholder: string;
+    other: string;
+    required: string;
+    viaWhatsapp: string;
+  };
+  notFound: { title: string; text: string; back: string };
+}
+
+export interface HomeCopy {
+  metaTitle: string;
+  metaDescription: string;
+  eyebrow: string;
+  h1: string;
+  lead: string;
+  servicesHeading: string;
+  servicesIntro: string;
+  /** Hero service + area finder. */
+  finder: { serviceLabel: string; servicePlaceholder: string; areaLabel: string; areaPlaceholder: string; submit: string };
+  /** Lead-in before the hero Call / WhatsApp buttons. */
+  talkNow: string;
+  allServicesCount: (n: number) => string;
+  /** Text beside the FAQ heading. */
+  faqAside: string;
+  whyHeading: string;
+  why: Feature[];
+  processHeading: string;
+  process: Feature[];
+  areasHeading: string;
+  areasIntro: string;
+  faqs: Faq[];
+}
+
+export interface PageCopy {
+  metaTitle: string;
+  metaDescription: string;
+  h1: string;
+  intro: string[];
+}
+
+export interface AboutCopy extends PageCopy {
+  sections: { heading: string; body: string[] }[];
+}
+
+export interface AreaPageTemplates {
+  metaTitle: (town: string) => string;
+  metaDescription: (town: string) => string;
+  h1: (town: string) => string;
+  faqs: (town: string, km: number | null) => Faq[];
+}
+
+export interface ContentBundle {
+  lang: Lang;
+  ui: UiCopy;
+  home: HomeCopy;
+  servicesIndex: PageCopy;
+  areasIndex: PageCopy;
+  about: AboutCopy;
+  contact: PageCopy;
+  faq: PageCopy & { groups: { heading: string; faqs: Faq[] }[] };
+  privacy: PageCopy & { sections: { heading: string; body: string[] }[] };
+  areaTemplates: AreaPageTemplates;
+  services: Record<ServiceSlug, ServiceCopy>;
+  areas: Record<AreaSlug, AreaCopy>;
+}
+
+/* ----- Catalog (language-neutral) ---------------------------------------- */
+
+export type ServiceSlug =
+  | 'fibre-installation-cutovers'
+  | 'signal-investigations'
+  | 'network-cabling'
+  | 'vsat-satellite-internet'
+  | 'router-wifi-installation'
+  | 'router-configuration'
+  | 'cctv-installation'
+  | 'onsite-offline-support'
+  | 'lte-5g-antenna-installation'
+  | 'power-backup-ups'
+  | 'computer-laptop-repairs'
+  | 'remote-it-support'
+  | 'business-it-support'
+  | 'email-backup-cloud';
+
+export type AreaSlug =
+  | 'port-shepstone'
+  | 'oslo-beach'
+  | 'umtentweni'
+  | 'sea-park'
+  | 'southport'
+  | 'hibberdene'
+  | 'pennington'
+  | 'umzinto'
+  | 'shelly-beach'
+  | 'uvongo'
+  | 'margate'
+  | 'ramsgate'
+  | 'southbroom'
+  | 'port-edward'
+  | 'marburg'
+  | 'gamalakhe'
+  | 'oribi-gorge'
+  | 'paddock'
+  | 'izingolweni'
+  | 'harding'
+  | 'ugu-district';
+
+export interface ServiceMeta {
+  slug: ServiceSlug;
+  icon: IconName;
+  category: ServiceCategory;
+  related: ServiceSlug[];
+  /** Feature on the home page grid. */
+  featured: boolean;
+}
+
+export interface AreaMeta {
+  slug: AreaSlug;
+  name: string;
+  region: 'south' | 'north' | 'inland' | 'district';
+  /** Approximate road distance from Port Shepstone CBD; null for the HQ / district page. */
+  distanceKm: number | null;
+  /** Local municipality, for schema `containedInPlace`. */
+  municipality: string;
+  popularServices: ServiceSlug[];
+  nearby: AreaSlug[];
+}

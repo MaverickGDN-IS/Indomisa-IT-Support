@@ -1,0 +1,268 @@
+import { SITE_CONFIG } from '../../config/site.config';
+import { ContentBundle } from '../types';
+import { AREAS_ZU } from './areas';
+import { SERVICES_ZU } from './services';
+
+const brand = SITE_CONFIG.brand.name;
+
+const VOWEL = /^[AEIOUaeiou]/;
+/** Locative "in <town>": ePort Shepstone, eMargate, e-Uvongo. */
+const loc = (town: string) => (VOWEL.test(town) ? `e-${town}` : `e${town}`);
+/** Noun-class prefix for a place name as subject: iMargate, i-Uvongo. */
+const subj = (town: string) => (VOWEL.test(town) ? `i-${town}` : `i${town}`);
+
+/** isiZulu site copy. REVIEW: have a native isiZulu speaker review before launch. */
+export const CONTENT_ZU: ContentBundle = {
+  lang: 'zu',
+
+  ui: {
+    nav: { home: 'Ikhaya', services: 'Izinsiza', areas: 'Izindawo', about: 'Ngathi', faq: 'Imibuzo', contact: 'Xhumana nathi' },
+    cta: {
+      call: 'Sishayele',
+      callNumber: (phone) => `Shayela ${phone}`, // REVIEW
+      whatsapp: 'Sithumelele i-WhatsApp',
+      quote: 'Thola ikhotheshini mahhala',
+      email: 'Sithumelele i-imeyili',
+      viewService: 'Buka insiza',
+      allServices: 'Zonke izinsiza',
+      allAreas: 'Zonke izindawo esizisebenzelayo',
+      learnMore: 'Funda kabanzi',
+    },
+    common: {
+      skipToContent: 'Yeqela okuqukethwe',
+      languageName: 'isiZulu',
+      switchLanguage: 'English',
+      breadcrumbHome: 'Ikhaya',
+      faqHeading: 'Imibuzo evame ukubuzwa',
+      idealFor: 'Kulungele',
+      whatWeDo: 'Esikwenzayo',
+      relatedServices: 'Izinsiza ezihlobene',
+      areasWeServe: 'Izindawo esizisebenzelayo',
+      popularIn: (town) => `Izinsiza ezidumile ${loc(town)}`,
+      nearbyAreas: 'Izindawo eziseduze',
+      allServicesIn: (town) => `Zonke izinsiza ze-IT nezochwepheshe ${loc(town)}`,
+      contactHeading: 'Xhumana nathi',
+      hours: 'Amahora okusebenza',
+      closed: 'Kuvaliwe',
+      days: {
+        Monday: 'UMsombuluko', Tuesday: 'ULwesibili', Wednesday: 'ULwesithathu', Thursday: 'ULwesine',
+        Friday: 'ULwesihlanu', Saturday: 'UMgqibelo', Sunday: 'ISonto',
+      },
+      followUs: 'Silandele',
+      serviceAreaNote: 'Sisebenzela iPort Shepstone, iHibiscus Coast nesiFunda sase-Ugu, KZN.',
+      rights: 'Wonke amalungelo agodliwe.',
+      privacy: 'Inqubomgomo yobumfihlo',
+      // REVIEW (native speaker): area link anchor text + base label
+      areaLink: (town) => `Uchwepheshe we-IT ${loc(town)}`,
+      baseLabel: 'Isizinda',
+      approxDistance: (km) => `Cishe ama-${km} km ukusuka ePort Shepstone`,
+      callOutHeading: 'Bhuka uchwepheshe',
+      ctaBandTitle: 'Udinga uchwepheshe? Singabendawo futhi sikulungele ukusiza.',
+      ctaBandText: 'Shayela, thumela i-WhatsApp noma umlayezo, sizokuphendula ngokushesha ngesikhathi nekhotheshini.',
+      menu: 'Imenyu',
+      close: 'Vala',
+    },
+    categories: {
+      connectivity: 'I-inthanethi nokuxhumana',
+      networking: 'Amanethiwekhi ne-Wi-Fi',
+      security: 'Ukuphepha',
+      support: 'Usizo lwe-IT',
+    },
+    regions: {
+      south: 'IPort Shepstone neNingizimu Ugu',
+      north: 'Enyakatho nePort Shepstone',
+      inland: 'Ngaphakathi nasemaphandleni',
+      district: 'Isifunda sonke',
+    },
+    form: {
+      heading: 'Cela ikhotheshini noma ukuvakashelwa',
+      intro: 'Sitshele ukuthi udingani nokuthi ukuphi. Sivame ukuphendula emahoreni ambalwa omsebenzi.',
+      name: 'Igama lakho',
+      phone: 'Inombolo yocingo / i-WhatsApp',
+      email: 'I-imeyili (uma uthanda)',
+      area: 'Indawo yakho',
+      service: 'Insiza oyidingayo',
+      message: 'Sitshele ngenkinga noma umsebenzi',
+      consent: 'Ngiyavuma ukuthi imininingwane yami ingasetshenziswa ukuphendula lo mbuzo, ngokwenqubomgomo yobumfihlo.',
+      submit: 'Thumela isicelo',
+      sending: 'Kuyathunyelwa…',
+      success: 'Siyabonga! Umlayezo wakho uthunyelwe. Sizoxhumana nawe maduze.',
+      error: 'Uxolo, kukhona okungahambanga kahle. Sicela usishayele noma usithumelele i-WhatsApp.',
+      selectPlaceholder: 'Sicela ukhethe…',
+      other: 'Okunye / angiqinisekile',
+      required: 'Kuyadingeka',
+      viaWhatsapp: 'Isicelo sakho sizovuleka ku-WhatsApp ukuze usithumele kithi.',
+    },
+    notFound: {
+      title: 'Ikhasi alitholakalanga',
+      text: 'Uxolo, asilitholanga lelo khasi. Kungenzeka lisusiwe.',
+      back: 'Buyela ekhasini lokuqala',
+    },
+  },
+
+  home: {
+    metaTitle: `Uchwepheshe we-IT ePort Shepstone | Fibre, Wi-Fi ne-CCTV | ${brand}`,
+    metaDescription:
+      'Ochwepheshe be-IT bendawo ePort Shepstone naseNingizimu Ugu lwe-KZN. I-fibre, ukusetha i-Wi-Fi ne-router, i-VSAT, izintambo zenethiwekhi, i-CCTV nosizo lwe-IT.',
+    eyebrow: 'IPort Shepstone · INingizimu Ugu lwe-KZN · Isifunda sase-Ugu',
+    h1: 'Ochwepheshe be-IT ePort Shepstone: i-Fibre, i-Wi-Fi, i-CCTV nosizo lweNethiwekhi',
+    lead:
+      'Ochwepheshe bendawo abathembekile bamakhaya, amabhizinisi namapulazi — kusukela ekushintsheleni ku-fibre nokusetha i-router kuya ku-VSAT, izintambo zenethiwekhi, i-CCTV nosizo uma ungaxhunyiwe.',
+    servicesHeading: 'Izinsiza ze-IT nezenethiwekhi eNingizimu Ugu', // REVIEW
+    servicesIntro:
+      'Konke okuphakathi kwe-inthanethi emgwaqweni wakho namadivayisi asezandleni zakho — kufakwa, kusethwa futhi kusekelwa ngochwepheshe bendawo.',
+    // REVIEW (native speaker): hero finder + new home strings
+    finder: {
+      serviceLabel: 'Udingani?',
+      servicePlaceholder: 'Khetha insiza…',
+      areaLabel: 'Ukuphi?',
+      areaPlaceholder: 'Khetha indawo yakho…',
+      submit: 'Thola uchwepheshe',
+    },
+    talkNow: 'Noma khuluma nathi manje:',
+    allServicesCount: (n) => `Zonke izinsiza ezingu-${n}`,
+    faqAside: 'Awuyitholi impendulo yakho? Shayela noma usithumelele i-WhatsApp — sijabule ukukusiza.',
+    whyHeading: `Kungani amakhasimende aseNingizimu Ugu ekhetha i-${brand}`,
+    why: [
+      { title: 'Singabendawo futhi siseduze', text: 'Sisekelwe ePort Shepstone, ngakho sifika kuwe ngokushesha.' },
+      { title: 'Amanani acacile', text: 'Sikutshela izindleko ngaphambi kokuqala. Azikho izimanga.' },
+      { title: 'Uchwepheshe oyedwa wakho konke', text: 'I-fibre, i-Wi-Fi, izintambo, i-CCTV namakhompyutha — awudingi ukushayela izinkampani ezintathu.' },
+      { title: 'Umsebenzi ohlanzekile nohloliwe', text: 'Yonke intambo iyahlolwa, konke kuyabhalwa, futhi sishiya indawo ihlanzekile.' },
+      { title: 'Usizo olulula', text: 'Sichaza esikutholile nesikwenzile, ngaphandle kwamagama anzima.' },
+      { title: 'Usizo ngemva komsebenzi', text: 'Uma kukhona okungalungile kamuva, siyabuya sikulungise.' },
+    ],
+    processHeading: 'Kusebenza kanjani',
+    process: [
+      { title: 'Xhumana nathi', text: 'Shayela, thumela i-WhatsApp noma ugcwalise ifomu nendawo yakho.' },
+      { title: 'Ikhotheshini nokubhuka', text: 'Sikutshela izindleko kusengaphambili futhi sibhuke isikhathi esikufanelayo.' },
+      { title: 'Senza umsebenzi', text: 'Uchwepheshe uyafaka, asethe noma alungise — futhi ahlole konke.' },
+      { title: 'Usizo oluqhubekayo', text: 'Sitholakala ocingweni noma ku-WhatsApp uma udinga usizo kamuva.' },
+    ],
+    areasHeading: 'Izindawo esizisebenzelayo',
+    areasIntro:
+      'Sisebenzela iPort Shepstone neHibiscus Coast, enyakatho kuya eHibberdene nase-Umzinto, eningizimu kuya ePort Edward, nangaphakathi kuya eHarding nesiFunda sase-Ugu.',
+    faqs: [
+      { q: 'Nisebenzela ziphi izindawo?', a: 'Sisekelwe ePort Shepstone futhi sisebenzela iNingizimu Ugu lwe-KZN kusukela e-Umzinto nasePennington kuya ePort Edward, nezindawo zangaphakathi njengeMarburg, iGamalakhe, i-Oribi Gorge, iPaddock, i-Izingolweni neHarding.' },
+      { q: 'Nisebenza namakhaya noma amabhizinisi kuphela?', a: 'Kokubili. Sisiza abanikazi bamakhaya, abanikazi bezindlu zamaholide, amabhizinisi amancane, amapulazi, amalogi, izikole nemitholampilo.' },
+      { q: 'Ningafika ngalo lolo suku?', a: 'Ezindaweni eziningi eziseduze nePort Shepstone singafika ngalo lolo suku noma ngosuku olulandelayo. Xhumana nathi ukuze uhlole.' },
+      { q: 'Ngiyithola kanjani ikhotheshini?', a: 'Sishayele noma usithumelele i-WhatsApp, noma ugcwalise ifomu nendawo yakho nalokho okudingayo.' },
+    ],
+  },
+
+  servicesIndex: {
+    metaTitle: `Izinsiza ze-IT nezochwepheshe | Port Shepstone | ${brand}`,
+    metaDescription:
+      'I-fibre, ukuphenya isignali, izintambo zenethiwekhi ne-VSAT, ukufakwa kwe-router ne-Wi-Fi, i-CCTV, i-UPS, ukulungiswa kwamakhompyutha nosizo lwe-IT eNingizimu Ugu.',
+    h1: 'Izinsiza ze-IT nezochwepheshe',
+    intro: [
+      'Kusukela lapho i-inthanethi ifika endaweni yakho kuya kudivayisi yokugcina egumbini elikude kakhulu, siyafaka, sisethe futhi sisekele. Buka izinsiza zethu ngezansi noma uxhumane nathi uma ungaqiniseki ukuthi udingani.',
+    ],
+  },
+
+  areasIndex: {
+    metaTitle: `Izindawo Esizisebenzelayo | Ochwepheshe be-IT KZN | ${brand}`,
+    metaDescription:
+      'Ochwepheshe be-IT, fibre, Wi-Fi ne-CCTV ePort Shepstone, eMargate, eShelly Beach, e-Uvongo, eHibberdene, ePort Edward, eHarding nesiFunda sase-Ugu.',
+    h1: 'Izindawo Esizisebenzelayo eNingizimu Ugu lwe-KZN',
+    intro: [
+      'Sisekelwe ePort Shepstone futhi sihamba kuso sonke isiFunda sase-Ugu — ogwini nangaphakathi. Khetha indawo yakho ngezansi.',
+      'Awuyiboni indawo yakho? Kungenzeka siyayisebenzela. Xhumana nathi.',
+    ],
+  },
+
+  about: {
+    metaTitle: `Ngathi | Ochwepheshe be-IT bendawo ePort Shepstone | ${brand}`,
+    metaDescription: `I-${brand} yibhizinisi le-IT nezochwepheshe elisePort Shepstone elisebenzela amakhaya, amabhizinisi namapulazi eNingizimu Ugu.`,
+    h1: `Mayelana ne-${brand}`,
+    intro: [
+      `I-${brand} yibhizinisi lendawo le-IT nezochwepheshe elisePort Shepstone, KwaZulu-Natal. Sisiza amakhaya, amabhizinisi, amapulazi nezinhlangano ukuthi zihlale zixhunyiwe, ziphephile futhi zikhiqiza.`,
+    ],
+    sections: [
+      { heading: 'Esikwenzayo', body: ['Sigxile engxenyeni yobuchwepheshe esebenzayo: ukwenza i-fibre ne-satellite isebenze, ukwakha i-Wi-Fi efinyelela yonke indawo, ukufaka izintambo zenethiwekhi, ukufaka i-CCTV nokulungisa izinkinga ze-IT.'] },
+      { heading: 'Indlela esisebenza ngayo', body: ['Sikholelwa emananini acacile, emsebenzini ohlanzekile nasezincazelweni ezicacile. Sihlola konke ngaphambi kokuhamba futhi sihlala sitholakala ngemva kwalokho.'] },
+      { heading: 'Esibasizayo', body: ['Abanikazi bamakhaya nezindlu zamaholide, amabhizinisi amancane nezitolo, izindlu zezivakashi namalogi, amapulazi, izikole, imitholampilo nezinhlangano zomphakathi.'] },
+    ],
+  },
+
+  contact: {
+    metaTitle: `Xhumana Nathi | Uchwepheshe we-IT ePort Shepstone | ${brand}`,
+    metaDescription: `Xhumana ne-${brand} nge-fibre, i-Wi-Fi, i-CCTV, izintambo nosizo lwe-IT ePort Shepstone naseNingizimu Ugu. Shayela, i-WhatsApp noma umlayezo.`,
+    h1: 'Xhumana Nathi',
+    intro: [
+      'Indlela esheshayo yokufinyelela kithi ngocingo noma nge-WhatsApp. Ungasebenzisa nefomu elingezansi — sitshele indawo yakho nalokho okudingayo.',
+    ],
+  },
+
+  faq: {
+    metaTitle: `Imibuzo Evame Ukubuzwa | IT, Fibre, Wi-Fi ne-CCTV | ${brand}`,
+    metaDescription: 'Izimpendulo zemibuzo evamile mayelana ne-fibre, i-Wi-Fi, i-VSAT, i-CCTV, imali yokuza nosizo lwe-IT eNingizimu Ugu lwe-KZN.',
+    h1: 'Imibuzo Evame Ukubuzwa',
+    intro: ['Awuyitholi impendulo yakho? Sishayele noma usithumelele i-WhatsApp.'],
+    groups: [
+      {
+        heading: 'Ukubhuka namanani',
+        faqs: [
+          { q: 'Niyayikhokhisa imali yokuza?', a: 'Imali yokuza incike ebangeni ukusuka ePort Shepstone nesikhathi sosuku. Sihlale sikutshela intengo kusengaphambili.' },
+          { q: 'Ninikeza amakhotheshini mahhala?', a: 'Yebo, emisebenzini eminingi singakunika ikhotheshini ngencazelo nezithombe. Imisebenzi emikhulu ingadinga ukuvakashelwa kuqala.' },
+          { q: 'Nemukela ziphi izindlela zokukhokha?', a: 'I-EFT namakhadi. Cela uma udinga ikhotheshini noma i-invoyisi esemthethweni.' },
+          { q: 'Niyasebenza ngemva kwamahora noma ngezimpelasonto?', a: 'Sisebenza ngoMgqibelo ekuseni futhi singahlela umsebenzi ngemva kwamahora emabhizinisini nasezimweni eziphuthumayo.' },
+        ],
+      },
+      {
+        heading: 'I-inthanethi ne-Wi-Fi',
+        faqs: [
+          { q: 'I-ISP yami ithi ulayini uphilile, kodwa i-inthanethi ihamba kancane. Ningasiza?', a: 'Yebo. Izinkinga eziningi ze-"inthanethi ehamba kancane" zisendlini — indawo ye-router, ukuphazamiseka kwe-Wi-Fi, izintambo noma amadivayisi.' },
+          { q: 'Ningangisiza ngikhethe umhlinzeki we-fibre noma we-LTE?', a: 'Singakweluleka ngokusebenza kahle endaweni yakho, futhi sisethe noma yimuphi umhlinzeki owukhethayo.' },
+          { q: 'I-inthanethi yami izosebenza ngesikhathi se-load-shedding?', a: 'I-fibre ivame ukusebenza; udinga ugesi wokulondoloza we-router nebhokisi le-fibre. Sifaka ama-UPS amancane.' },
+        ],
+      },
+      {
+        heading: 'I-CCTV nokuphepha',
+        faqs: [
+          { q: 'Ningasetha ukubuka efonini kumakhamera ami akhona?', a: 'Ngokuvamile, yebo. Singasetha isiqopha ne-router ukuze ubuke ukude ngokuphepha.' },
+          { q: 'Niyawafaka amakhamera emapulazini?', a: 'Yebo, kuhlanganise izintambo ezinde, izixhumanisi ezingenantambo nogesi welanga noma i-UPS.' },
+        ],
+      },
+    ],
+  },
+
+  privacy: {
+    metaTitle: `Inqubomgomo Yobumfihlo | ${brand}`,
+    metaDescription: `Indlela i-${brand} eqoqa, esebenzisa futhi evikela ngayo imininingwane yakho ngokomthetho we-POPIA.`,
+    h1: 'Inqubomgomo Yobumfihlo',
+    intro: [`Le nqubomgomo ichaza ukuthi i-${brand} iqoqa futhi isebenzisa kanjani imininingwane yomuntu siqu, ngokoMthetho Wokuvikelwa Kolwazi Lomuntu Siqu (POPIA).`],
+    sections: [
+      { heading: 'Esikuqoqayo', body: ['Uma uxhumana nathi siqoqa imininingwane osinika yona — njengegama lakho, inombolo yocingo, i-imeyili, indawo nencazelo yalokho okudingayo.'] },
+      { heading: 'Indlela esiyisebenzisa ngayo', body: ['Sisebenzisa imininingwane yakho kuphela ukuphendula umbuzo wakho, ukunikeza amakhotheshini nezinsiza, nokuthumela ama-invoyisi. Asiyidayisi imininingwane yakho.'] },
+      { heading: 'Ukwabelana', body: ['Sabelana ngemininingwane kuphela nabahlinzeki besevisi esibasebenzisayo ukuqhuba ibhizinisi lethu, futhi kuphela uma kudingeka.'] },
+      { heading: 'Amalungelo akho', body: ['Ungacela ukubona, ukulungisa noma ukususa imininingwane esinayo ngawe ngokuxhumana nathi.'] },
+      { heading: 'Ukuhlaziywa kwewebhusayithi', body: ['Uma kuvuliwe, sisebenzisa ukuhlaziya okuhlonipha ubumfihlo ukuqonda ukuthi izivakashi zisebenzisa kanjani isayithi.'] },
+    ],
+  },
+
+  areaTemplates: {
+    metaTitle: (town) => `Uchwepheshe we-IT ${loc(town)} | Fibre, Wi-Fi ne-CCTV | ${brand}`,
+    metaDescription: (town) =>
+      `Ochwepheshe be-IT nenethiwekhi ${loc(town)}, KZN. I-fibre, ukusetha i-Wi-Fi ne-router, i-VSAT, izintambo, i-CCTV nosizo lwe-IT. Shayela noma i-WhatsApp.`,
+    h1: (town) => `Izinsiza zochwepheshe be-IT neNethiwekhi ${loc(town)}`,
+    faqs: (town, km) => [
+      {
+        q: `Niyeza yini ${loc(town)}?`,
+        a: km
+          ? `Yebo. ${subj(town)} icishe ibe ngama-${km} km ukusuka ePort Shepstone futhi iyingxenye yendawo esiyisebenzelayo njalo. Sikutshela imali yokuza kusengaphambili.`
+          : `Yebo. ${subj(town)} iyingxenye yendawo yethu eyinhloko, ngakho singafika ngokushesha.`,
+      },
+      {
+        q: `Yiziphi izinsiza ze-IT eninikeza ${loc(town)}?`,
+        a: `${loc(town).replace(/^e/, "E")} sinikeza ukushintshela ku-fibre, ukuphenya isignali, izintambo zenethiwekhi ne-VSAT, ukufakwa kwe-router ne-Wi-Fi, i-CCTV, i-UPS, ukulungiswa kwamakhompyutha nosizo lwe-IT endaweni nolokude.`,
+      },
+      {
+        q: `Ngimbhuka kanjani uchwepheshe ${loc(town)}?`,
+        a: `Sishayele noma usithumelele i-WhatsApp, noma usebenzise ifomu bese ukhetha ${subj(town)} njengendawo yakho.`,
+      },
+    ],
+  },
+
+  services: SERVICES_ZU,
+  areas: AREAS_ZU,
+};

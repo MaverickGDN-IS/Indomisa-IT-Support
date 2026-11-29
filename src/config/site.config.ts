@@ -1,0 +1,213 @@
+/**
+ * ============================================================================
+ *  SITE CONFIG — the single place to plug in branding and business details.
+ * ============================================================================
+ *
+ *  Everything a client/rebrand would change lives here: name, logo files,
+ *  colours, contact details (NAP), opening hours, social links, form endpoint
+ *  and analytics. Page copy lives in `src/content/{en,zu}`.
+ *
+ *  LOCAL SEO NOTE: the business Name, Address and Phone (NAP) below must match
+ *  your Google Business Profile *exactly* (same spelling, same phone format).
+ *  Inconsistent NAP across the web is one of the biggest local-ranking killers.
+ *
+ *  Values marked `TODO` are placeholders. `npm run build` prints a warning
+ *  while any placeholder is still present in the generated HTML.
+ */
+
+export interface SiteConfig {
+  /** Canonical production origin, no trailing slash. Used for canonical URLs, sitemap, OG tags. */
+  siteUrl: string;
+  brand: {
+    name: string;
+    /** Registered company name (privacy policy / footer). */
+    legalName: string;
+    tagline: { en: string; zu: string };
+    /** Paths are relative to /public. Set `logo` to null to fall back to a text wordmark. */
+    logo: string | null;
+    /** Optional light version for dark backgrounds (footer). */
+    logoOnDark: string | null;
+    logoWidth: number;
+    logoHeight: number;
+    favicon: string;
+    /** 1200x630 image used for Facebook/WhatsApp/LinkedIn link previews. */
+    ogImage: string;
+  };
+  theme: {
+    /** Any CSS colour. These become CSS custom properties on <html>. */
+    primary: string;
+    primaryContrast: string;
+    accent: string;
+    surface: string;
+    surfaceAlt: string;
+    text: string;
+    textMuted: string;
+    border: string;
+    footerBg: string;
+    footerText: string;
+    radius: string;
+    fontFamily: string;
+    headingFontFamily: string;
+  };
+  contact: {
+    /** Display format, e.g. "039 000 0000". */
+    phoneDisplay: string;
+    /** E.164 format for tel: links and schema, e.g. "+27390000000". */
+    phoneE164: string;
+    /** WhatsApp number in international format WITHOUT + or spaces, e.g. "27820000000". */
+    whatsapp: string;
+    /** Pre-filled WhatsApp message (per language). */
+    whatsappMessage: { en: string; zu: string };
+    email: string;
+    address: {
+      street: string;
+      suburb: string;
+      city: string;
+      postalCode: string;
+      province: string;
+      countryCode: string;
+    };
+    /** Set to false if you work from home and don't want the street shown (service-area business). */
+    showStreetAddress: boolean;
+    geo: { lat: number; lng: number };
+    /** Link to your Google Business Profile / Maps listing. */
+    googleMapsUrl: string;
+    /** Google "write a review" short link (from your Business Profile). */
+    googleReviewUrl: string;
+  };
+  /** Schema.org openingHoursSpecification. 24h "HH:MM". */
+  hours: { days: ('Monday' | 'Tuesday' | 'Wednesday' | 'Thursday' | 'Friday' | 'Saturday' | 'Sunday')[]; opens: string; closes: string }[];
+  /** Shown in the trust bar. Leave a value empty to hide that item. */
+  highlights: {
+    yearsExperience: string;
+    responseTime: { en: string; zu: string };
+    afterHours: { en: string; zu: string };
+  };
+  social: {
+    facebook?: string;
+    instagram?: string;
+    linkedin?: string;
+    tiktok?: string;
+    youtube?: string;
+  };
+  forms: {
+    /**
+     * POST endpoint that accepts JSON (e.g. Formspree "https://formspree.io/f/xxxx",
+     * Getform, Basin, or your own API). Leave empty and the form falls back to
+     * opening WhatsApp with the message pre-filled.
+     */
+    endpoint: string;
+  };
+  analytics: {
+    /** Google Analytics 4 measurement ID, e.g. "G-XXXXXXX". Empty = disabled. */
+    ga4Id: string;
+    /** Google Search Console HTML-tag verification code. */
+    googleSiteVerification: string;
+    /** Bing Webmaster Tools verification code. */
+    bingSiteVerification: string;
+  };
+  seo: {
+    /** Schema.org LocalBusiness subtype(s). */
+    schemaType: string[];
+    priceRange: string;
+    /** Year the business started, used in schema `foundingDate`. */
+    foundingYear: string;
+    /** Radius (km) around Port Shepstone you're willing to travel; used in schema. */
+    serviceRadiusKm: number;
+  };
+}
+
+export const SITE_CONFIG: SiteConfig = {
+  siteUrl: 'https://www.example.co.za', // TODO: your real domain
+
+  brand: {
+    name: 'Indomisa IT Support', // TODO: confirm trading name (must match Google Business Profile)
+    legalName: 'Indomisa IT Support (Pty) Ltd', // TODO
+    tagline: {
+      en: 'Fibre, Wi-Fi, CCTV & IT technicians on the KZN South Coast',
+      zu: 'Ochwepheshe be-Fibre, Wi-Fi, CCTV ne-IT eNingizimu Ugu lwe-KZN',
+    },
+    logo: 'brand/logo.svg',
+    logoOnDark: 'brand/logo-on-dark.svg',
+    logoWidth: 134,
+    logoHeight: 40,
+    favicon: 'favicon.ico',
+    ogImage: 'brand/og-image.png',
+  },
+
+  theme: {
+    primary: '#5980a6',
+    primaryContrast: '#f2f2f3',
+    accent: '#5980a6',
+    surface: '#f2f2f3',
+    surfaceAlt: '#e9e9ea',
+    text: '#1d1f20',
+    textMuted: '#5d5d60',
+    border: 'rgba(29, 31, 32, 0.16)',
+    footerBg: '#f2f2f3',
+    footerText: '#1d1f20',
+    radius: '0',
+    // Self-hosted in public/fonts (see @font-face in src/styles.scss)
+    fontFamily: "'Barlow', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif",
+    headingFontFamily: "'Barlow Condensed', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif",
+  },
+
+  contact: {
+    phoneDisplay: '039 000 0000', // TODO
+    phoneE164: '+27390000000', // TODO
+    whatsapp: '27000000000', // TODO
+    whatsappMessage: {
+      en: 'Hi, I found you on your website and need help with: ',
+      zu: 'Sawubona, nginitholile kuwebhusayithi yenu, ngidinga usizo nge: ',
+    },
+    email: 'info@example.co.za', // TODO
+    address: {
+      street: '0 Example Street', // TODO
+      suburb: 'Port Shepstone',
+      city: 'Port Shepstone',
+      postalCode: '4240',
+      province: 'KwaZulu-Natal',
+      countryCode: 'ZA',
+    },
+    showStreetAddress: false,
+    geo: { lat: -30.7414, lng: 30.4549 }, // Port Shepstone CBD — TODO: replace with your exact pin
+    googleMapsUrl: '', // TODO
+    googleReviewUrl: '', // TODO
+  },
+
+  hours: [
+    { days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '17:00' },
+    { days: ['Saturday'], opens: '08:00', closes: '13:00' },
+  ],
+
+  highlights: {
+    yearsExperience: '5+', // TODO
+    responseTime: { en: 'Same-day call-outs', zu: 'Siyafika ngalo lolo suku' },
+    afterHours: { en: 'After-hours emergencies', zu: 'Izimo eziphuthumayo ngemva kwamahora' },
+  },
+
+  social: {
+    facebook: '',
+    instagram: '',
+    linkedin: '',
+    tiktok: '',
+    youtube: '',
+  },
+
+  forms: {
+    endpoint: '', // TODO: e.g. 'https://formspree.io/f/abcd1234'
+  },
+
+  analytics: {
+    ga4Id: '',
+    googleSiteVerification: '',
+    bingSiteVerification: '',
+  },
+
+  seo: {
+    schemaType: ['LocalBusiness', 'ProfessionalService'],
+    priceRange: 'R',
+    foundingYear: '',
+    serviceRadiusKm: 90,
+  },
+};

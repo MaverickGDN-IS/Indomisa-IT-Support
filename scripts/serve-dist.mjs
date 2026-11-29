@@ -1,0 +1,21 @@
+// Minimal static server for previewing the prerendered build like a static host would.
+// Usage: npm run serve:dist  ->  http://localhost:4300
+import { createReadStream, existsSync, statSync } from 'node:fs';
+import { createServer } from 'node:http';
+import { extname, join, normalize } from 'node:path';
+
+const ROOT = 'dist/indomisa-it-support/browser';
+const PORT = Number(process.env.PORT ?? 4300);
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon', '.xml': 'application/xml', '.txt': 'text/plain', '.webmanifest': 'application/manifest+json', '.json': 'application/json' };
+
+createServer((req, res) => {
+  const urlPath = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+  let file = normalize(join(ROOT, urlPath));
+  if (!file.startsWith(normalize(ROOT))) { res.writeHead(403).end(); return; }
+  if (existsSync(file) && statSync(file).isDirectory()) file = join(file, 'index.html');
+  else if (!extname(file) && existsSync(file + '/index.html')) file = join(file, 'index.html');
+  let status = 200;
+  if (!existsSync(file)) { file = join(ROOT, '404.html'); status = 404; }
+  res.writeHead(status, { 'Content-Type': TYPES[extname(file)] ?? 'application/octet-stream' });
+  createReadStream(file).pipe(res);
+}).listen(PORT, () => console.log(`Serving ${ROOT} at http://localhost:${PORT}`));
