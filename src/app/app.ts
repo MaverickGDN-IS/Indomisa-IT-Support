@@ -62,7 +62,7 @@ export class App {
       meta.updateTag({ name: 'msvalidate.01', content: SITE_CONFIG.analytics.bingSiteVerification });
     }
     const icon = this.doc.head.querySelector<HTMLLinkElement>('link[rel="icon"]');
-    if (icon) icon.href = '/' + SITE_CONFIG.brand.favicon;
+    if (icon) icon.setAttribute('href', SITE_CONFIG.brand.favicon); // relative to <base href>
   }
 
   /** GA4 is loaded only in the browser, after first render, and only if configured. */

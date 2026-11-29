@@ -16,8 +16,16 @@
  */
 
 export interface SiteConfig {
-  /** Canonical production origin, no trailing slash. Used for canonical URLs, sitemap, OG tags. */
+  /**
+   * Full public URL of the site root, no trailing slash (include any sub-folder).
+   * Used for canonical URLs, sitemap, OG tags. Must match `baseHref` in angular.json.
+   */
   siteUrl: string;
+  /**
+   * Test deployment: every page gets `noindex, nofollow` so search engines ignore it.
+   * Set to false on the real domain.
+   */
+  hideFromSearch: boolean;
   brand: {
     name: string;
     /** Registered company name (privacy policy / footer). */
@@ -118,7 +126,10 @@ export interface SiteConfig {
 }
 
 export const SITE_CONFIG: SiteConfig = {
-  siteUrl: 'https://www.example.co.za', // TODO: your real domain
+  // TEST deployment on GitHub Pages. For the real domain: siteUrl → 'https://www.yourdomain.co.za',
+  // hideFromSearch → false, and "baseHref" in angular.json → "/" (see README).
+  siteUrl: 'https://maverickgdn-is.github.io/Indomisa-IT-Support',
+  hideFromSearch: true,
 
   brand: {
     name: 'Indomisa IT Support', // TODO: confirm trading name (must match Google Business Profile)

@@ -38,6 +38,7 @@
           },
           "configurations": {
             "production": {
+              "baseHref": "/Indomisa-IT-Support/",
               "budgets": [
                 {
                   "type": "initial",

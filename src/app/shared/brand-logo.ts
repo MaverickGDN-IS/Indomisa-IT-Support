@@ -7,7 +7,7 @@ import { SITE_CONFIG } from '../../config/site.config';
   changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     @if (src(); as s) {
-      <img [src]="'/' + s" [alt]="name" [width]="w" [height]="h" [style.height.px]="height()" class="brand-logo__img" decoding="async" />
+      <img [src]="s" [alt]="name" [width]="w" [height]="h" [style.height.px]="height()" class="brand-logo__img" decoding="async" />
     } @else {
       <span class="brand-logo__text">{{ name }}</span>
     }

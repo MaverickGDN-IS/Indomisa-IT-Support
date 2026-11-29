@@ -13,6 +13,22 @@ npm run serve:dist   # preview the built static site → http://localhost:4300
 
 Deploy the folder `dist/indomisa-it-support/browser` to any static host, such as Cloudflare Pages, Netlify, Firebase Hosting, S3 + CloudFront or cPanel.
 
+## Deployment (currently: GitHub Pages test site)
+
+Every push to `main` builds and publishes the site via `.github/workflows/deploy-pages.yml`
+(repo **Settings → Pages → Source: GitHub Actions**). It is live at
+https://maverickgdn-is.github.io/Indomisa-IT-Support/ and is **hidden from search engines** (`hideFromSearch: true`).
+
+The test site lives in a sub-folder, so the build uses `"baseHref": "/Indomisa-IT-Support/"` (angular.json → production).
+All asset and page links are relative to that base, so nothing else changes between a sub-folder and a domain root.
+`npm run serve:dist` previews under the same sub-folder.
+
+**Moving to the real domain:**
+1. `angular.json` → `"baseHref": "/"`
+2. `site.config.ts` → `siteUrl: 'https://www.yourdomain.co.za'` and `hideFromSearch: false`
+3. GitHub → Settings → Pages → Custom domain (and point DNS at GitHub), or deploy the build folder to another host.
+4. Submit `/sitemap.xml` in Google Search Console.
+
 ## Where things live
 
 | What | File |

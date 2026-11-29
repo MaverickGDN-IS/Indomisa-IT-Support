@@ -7,11 +7,7 @@
  */
 
 /* ------------------------------------------------------------------ Fonts */
-/* Self-hosted (public/fonts, SIL OFL — see OFL.txt). Latin subset covers English + isiZulu. */
-@font-face { font-family: 'Barlow Condensed'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/barlow-condensed-latin-600-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/barlow-latin-400-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/barlow-latin-500-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Barlow'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/barlow-latin-600-normal.woff2') format('woff2'); }
+/* Self-hosted Barlow / Barlow Condensed: @font-face lives in src/index.html (base-href relative URLs). */
 
 :root {
   /* Driven by site.config.ts → theme */

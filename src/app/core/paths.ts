@@ -17,6 +17,14 @@ export function link(lang: Lang, path: string): string {
   return `${langPrefix(lang)}${clean}` || '/';
 }
 
+/**
+ * Same as link(), but relative to <base href> ("./services"), for plain href/action attributes
+ * that the router does not rewrite. Works at a domain root and in a sub-folder.
+ */
+export function baseHref(lang: Lang, path: string): string {
+  return '.' + link(lang, path);
+}
+
 export function absoluteUrl(lang: Lang, path: string): string {
   return `${SITE_CONFIG.siteUrl}${link(lang, path)}`;
 }

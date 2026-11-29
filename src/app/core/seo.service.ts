@@ -38,7 +38,8 @@ export class SeoService {
     this.title.setTitle(d.title);
 
     this.setName('description', d.description);
-    this.setName('robots', d.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large');
+    // hideFromSearch uses a distinct value so postbuild can still list these pages in the sitemap.
+    this.setName('robots', SITE_CONFIG.hideFromSearch ? 'noindex, nofollow' : d.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large');
 
     this.setProp('og:type', d.ogType ?? 'website');
     this.setProp('og:site_name', SITE_CONFIG.brand.name);

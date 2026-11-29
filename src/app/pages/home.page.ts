@@ -3,7 +3,7 @@ import { Router, RouterLink } from '@angular/router';
 import { SITE_CONFIG } from '../../config/site.config';
 import { AREAS, Lang, SERVICES, getContent } from '../../content';
 import { track } from '../core/analytics';
-import { link, telLink, whatsappLink } from '../core/paths';
+import { baseHref, link, telLink, whatsappLink } from '../core/paths';
 import { faqSchema } from '../core/schema';
 import { SeoService } from '../core/seo.service';
 import { AreaList } from '../shared/area-list';
@@ -25,7 +25,7 @@ import { ServiceGrid } from '../shared/service-grid';
         <p class="hero__lead">{{ h.lead }}</p>
 
         <!-- Service + area finder. A real GET form: without JS it lands on the areas page. -->
-        <form class="finder blueprint" method="get" [action]="l('/areas')" (submit)="find($event)">
+        <form class="finder blueprint" method="get" [action]="areasAction()" (submit)="find($event)">
           <label class="field">
             <span class="field__label">{{ h.finder.serviceLabel }}</span>
             <select name="service">
@@ -114,6 +114,7 @@ export class HomePage {
   protected readonly tel = telLink();
   protected readonly phone = SITE_CONFIG.contact.phoneDisplay;
   protected readonly wa = computed(() => whatsappLink(this.lang()));
+  protected readonly areasAction = computed(() => baseHref(this.lang(), '/areas'));
   protected readonly serviceCount = SERVICES.length;
   protected readonly finderAreas = AREAS.filter((a) => a.region !== 'district');
   protected readonly finderServices = computed(() => {

@@ -3,7 +3,7 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
 import { SITE_CONFIG } from '../../config/site.config';
 import { HREFLANG, Lang } from '../../content';
 import { LangService } from '../core/lang.service';
-import { link, telLink } from '../core/paths';
+import { baseHref, link, telLink } from '../core/paths';
 import { BrandLogo } from './brand-logo';
 import { Icon } from './icon';
 
@@ -71,7 +71,7 @@ export class SiteHeader {
   protected readonly ui = computed(() => this.langSvc.content().ui);
   protected readonly other = computed<Lang>(() => (this.langSvc.lang() === 'en' ? 'zu' : 'en'));
   protected readonly otherHreflang = computed(() => HREFLANG[this.other()]);
-  protected readonly otherHref = computed(() => link(this.other(), this.langSvc.neutralPath()));
+  protected readonly otherHref = computed(() => baseHref(this.other(), this.langSvc.neutralPath()));
 
   protected readonly nav = computed(() => {
     const n = this.ui().nav;
