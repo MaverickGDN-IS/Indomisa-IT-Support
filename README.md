@@ -13,21 +13,21 @@ npm run serve:dist   # preview the built static site → http://localhost:4300
 
 Deploy the folder `dist/indomisa-it-support/browser` to any static host, such as Cloudflare Pages, Netlify, Firebase Hosting, S3 + CloudFront or cPanel.
 
-## Deployment (currently: GitHub Pages test site)
+## Deployment (GitHub Pages, custom domain)
 
 Every push to `main` builds and publishes the site via `.github/workflows/deploy-pages.yml`
-(repo **Settings → Pages → Source: GitHub Actions**). It is live at
-https://maverickgdn-is.github.io/Indomisa-IT-Support/ and is **hidden from search engines** (`hideFromSearch: true`).
+(repo **Settings → Pages → Source: GitHub Actions**, **Custom domain: indomisaitsupport.co.za**, Enforce HTTPS).
+Live at **https://indomisaitsupport.co.za** (www redirects to it). GitHub issues and renews the SSL certificate automatically.
 
-The test site lives in a sub-folder, so the build uses `"baseHref": "/Indomisa-IT-Support/"` (angular.json → production).
-All asset and page links are relative to that base, so nothing else changes between a sub-folder and a domain root.
-`npm run serve:dist` previews under the same sub-folder.
+DNS (at the domain host): four `@` A records → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`;
+`www` CNAME → `maverickgdn-is.github.io`. Leave the mail/ftp records alone.
 
-**Moving to the real domain:**
-1. `angular.json` → `"baseHref": "/"`
-2. `site.config.ts` → `siteUrl: 'https://www.yourdomain.co.za'` and `hideFromSearch: false`
-3. GitHub → Settings → Pages → Custom domain (and point DNS at GitHub), or deploy the build folder to another host.
-4. Submit `/sitemap.xml` in Google Search Console.
+The site is built for the domain root (`"baseHref": "/"`) and `siteUrl` in `site.config.ts` must match the custom domain
+exactly — canonicals, hreflang, sitemap and structured data all use it.
+Asset and page links are relative to the base href, so the site can also be built into a sub-folder
+(e.g. `"baseHref": "/repo-name/"` + matching `siteUrl`, with `hideFromSearch: true` for a test copy).
+
+After launch: verify the domain in Google Search Console and submit `https://indomisaitsupport.co.za/sitemap.xml`.
 
 ## Where things live
 
@@ -80,7 +80,7 @@ For each language (`/` for English, `/zu/` for isiZulu): Home, Services, 14 serv
 - [ ] Have a **native isiZulu speaker review** `src/content/zu/`. It was drafted for launch.
 - [ ] Check the approximate distances in `catalog.ts`, and fill in the `TODO`s in the copy (About story, payment methods, privacy policy review).
 - [ ] **Google Business Profile.** This matters more than anything else for local ranking. Use exactly the same name, phone and address as `site.config.ts`, set your service areas, add photos and ask customers for reviews.
-- [ ] Google Search Console: verify the site (`analytics.googleSiteVerification`), then submit `/sitemap.xml`. Do the same in Bing Webmaster Tools.
+- [ ] Google Search Console: verify the site (`analytics.googleSiteVerification`), then submit `https://indomisaitsupport.co.za/sitemap.xml`. Do the same in Bing Webmaster Tools.
 - [ ] Optionally add the GA4 ID to `analytics.ga4Id`.
 - [ ] List the business with the same NAP on local directories (Yellow Pages SA, Snupit, Cylex, the Hibiscus Coast business directory and others).
 

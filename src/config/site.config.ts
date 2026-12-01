@@ -126,10 +126,10 @@ export interface SiteConfig {
 }
 
 export const SITE_CONFIG: SiteConfig = {
-  // TEST deployment on GitHub Pages. For the real domain: siteUrl → 'https://www.yourdomain.co.za',
-  // hideFromSearch → false, and "baseHref" in angular.json → "/" (see README).
-  siteUrl: 'https://maverickgdn-is.github.io/Indomisa-IT-Support',
-  hideFromSearch: true,
+  // Live on the custom domain via GitHub Pages (must match the custom domain set in repo Settings → Pages;
+  // "baseHref" in angular.json is "/"). Set hideFromSearch: true only for a test/staging copy.
+  siteUrl: 'https://indomisaitsupport.co.za',
+  hideFromSearch: false,
 
   brand: {
     name: 'Indomisa IT Support', // TODO: confirm trading name (must match Google Business Profile)
