@@ -18,7 +18,7 @@ const FOOTER_AREAS: AreaSlug[] = ['port-shepstone', 'margate', 'shelly-beach', '
     <footer class="site-footer">
       <div class="container site-footer__grid">
         <div class="site-footer__col site-footer__col--brand">
-          <app-brand-logo [height]="36" />
+          <app-brand-logo [onDark]="true" [height]="64" />
           <p>{{ ui().common.serviceAreaNote }}</p>
           @if (socials.length) {
             <p class="site-footer__social">

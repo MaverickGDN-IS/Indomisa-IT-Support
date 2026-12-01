@@ -13,7 +13,7 @@ import { CtaBand } from '../shared/cta-band';
   imports: [RouterLink, Breadcrumbs, CtaBand],
   template: `
     @let p = c().areasIndex;
-    <section class="page-hero">
+    <section class="dark page-hero">
       <div class="container">
         <app-breadcrumbs [items]="crumbs()" />
         <h1>{{ p.h1 }}</h1>

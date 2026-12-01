@@ -112,14 +112,24 @@ export const CONTENT_ZU: ContentBundle = {
     servicesIntro:
       'Konke okuphakathi kwe-inthanethi emgwaqweni wakho namadivayisi asezandleni zakho — kufakwa, kusethwa futhi kusekelwa ngochwepheshe bendawo.',
     // REVIEW (native speaker): hero finder + new home strings
+    h1Highlight: 'i-Fibre, i-Wi-Fi, i-CCTV',
     finder: {
+      title: 'Thola uchwepheshe eduze kwakho',
+      meta: (towns, services) => `Amadolobha angu-${towns} · Izinsiza ezingu-${services}`,
       serviceLabel: 'Udingani?',
       servicePlaceholder: 'Khetha insiza…',
       areaLabel: 'Ukuphi?',
       areaPlaceholder: 'Khetha indawo yakho…',
       submit: 'Thola uchwepheshe',
     },
-    talkNow: 'Noma khuluma nathi manje:',
+    trustSubs: {
+      base: 'Ochwepheshe bendawo, abatholakala kalula',
+      response: 'Ezindaweni eziningi eduze kwasePort Shepstone',
+      afterHours: 'Lapho ibhizinisi lakho lingeke lilinde',
+      experience: 'Amakhaya, amabhizinisi namapulazi',
+    },
+    processTitle: 'Kusukela ocingweni lokuqala kuze kulungiswe — ngezinyathelo ezine',
+    areasTitle: 'Uchwepheshe wakho we-IT wendawo, kusukela eMzinto kuya eHarding',
     allServicesCount: (n) => `Zonke izinsiza ezingu-${n}`,
     faqAside: 'Awuyitholi impendulo yakho? Shayela noma usithumelele i-WhatsApp — sijabule ukukusiza.',
     whyHeading: `Kungani amakhasimende aseNingizimu Ugu ekhetha i-${brand}`,

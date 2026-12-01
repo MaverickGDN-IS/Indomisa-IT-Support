@@ -16,7 +16,7 @@ import { Icon } from './icon';
     <header class="site-header">
       <div class="container site-header__inner">
         <a [routerLink]="l('/')" class="site-header__brand" [attr.aria-label]="brandName">
-          <app-brand-logo />
+          <app-brand-logo [onDark]="true" />
         </a>
 
         <a class="btn btn--primary site-header__call" [href]="tel" [attr.aria-label]="ui().cta.call + ' ' + phone">

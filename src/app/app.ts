@@ -54,7 +54,7 @@ export class App {
 
   private applyHeadConfig() {
     const meta = inject(Meta);
-    meta.updateTag({ name: 'theme-color', content: SITE_CONFIG.theme.primary });
+    meta.updateTag({ name: 'theme-color', content: '#133047' });
     if (SITE_CONFIG.analytics.googleSiteVerification) {
       meta.updateTag({ name: 'google-site-verification', content: SITE_CONFIG.analytics.googleSiteVerification });
     }

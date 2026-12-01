@@ -12,7 +12,7 @@ import { Icon } from './icon';
     <ul class="card-grid" [class.card-grid--4]="fourUp()">
       @for (s of items(); track s.slug) {
         <li class="card" [id]="s.slug">
-          <span class="card__icon"><app-icon [name]="s.icon" [size]="28" /></span>
+          <span class="card__icon"><app-icon [name]="s.icon" [size]="26" /></span>
           <h3 class="card__title"><a [routerLink]="s.href" class="card__link">{{ s.name }}</a></h3>
           <p class="card__text">{{ s.summary }}</p>
           <span class="card__more" aria-hidden="true">{{ more() }} <app-icon name="arrow" [size]="16" /></span>

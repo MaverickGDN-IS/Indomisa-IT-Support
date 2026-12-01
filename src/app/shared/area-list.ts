@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, computed, input } from '@angular/co
 import { RouterLink } from '@angular/router';
 import { AREAS, AreaSlug, Lang, getContent } from '../../content';
 import { link } from '../core/paths';
+import { Icon } from './icon';
 
 /**
  * Areas grouped by region, as internal links.
@@ -12,20 +13,20 @@ import { link } from '../core/paths';
 @Component({
   selector: 'app-area-list',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink],
+  imports: [RouterLink, Icon],
   template: `
     @if (variant() === 'rows') {
       <div class="area-cols">
         @for (g of groups(); track g.region) {
           @if (g.region !== 'district') {
             <div class="area-col">
-              <h3>{{ g.label }}</h3>
+              <h3><app-icon name="pin" [size]="18" />{{ g.label }}</h3>
               <ul>
                 @for (a of g.areas; track a.slug) {
                   <li>
                     <a class="area-row" [routerLink]="a.href">
                       <span>{{ a.anchor }}</span>
-                      <span class="area-row__km">{{ a.km }}</span>
+                      <span class="area-row__km" [class.area-row__km--base]="a.base">{{ a.km }}</span>
                     </a>
                   </li>
                 }
@@ -73,6 +74,7 @@ export class AreaList {
           slug: a.slug,
           name: a.name,
           anchor: ui.common.areaLink(a.name),
+          base: !a.distanceKm,
           km: a.distanceKm ? `${a.distanceKm} km` : ui.common.baseLabel,
           href: link(this.lang(), `/areas/${a.slug}`),
         })),

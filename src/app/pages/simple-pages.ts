@@ -29,7 +29,7 @@ function crumbSchema(lang: Lang, name: string, path: string) {
   imports: [Breadcrumbs, AreaList, CtaBand],
   template: `
     @let p = c().about;
-    <section class="page-hero">
+    <section class="dark page-hero">
       <div class="container container--narrow">
         <app-breadcrumbs [items]="crumbs()" />
         <h1>{{ p.h1 }}</h1>
@@ -70,7 +70,7 @@ export class AboutPage {
   imports: [Breadcrumbs, ContactForm, Icon],
   template: `
     @let p = c().contact; @let ui = c().ui;
-    <section class="page-hero">
+    <section class="dark page-hero">
       <div class="container">
         <app-breadcrumbs [items]="crumbs()" />
         <h1>{{ p.h1 }}</h1>
@@ -133,7 +133,7 @@ export class ContactPage {
   imports: [Breadcrumbs, FaqList, CtaBand],
   template: `
     @let p = c().faq;
-    <section class="page-hero">
+    <section class="dark page-hero">
       <div class="container container--narrow">
         <app-breadcrumbs [items]="crumbs()" />
         <h1>{{ p.h1 }}</h1>
@@ -177,7 +177,7 @@ export class FaqPage {
   imports: [Breadcrumbs],
   template: `
     @let p = c().privacy;
-    <section class="page-hero">
+    <section class="dark page-hero">
       <div class="container container--narrow">
         <app-breadcrumbs [items]="crumbs()" />
         <h1>{{ p.h1 }}</h1>

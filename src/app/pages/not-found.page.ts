@@ -9,7 +9,7 @@ import { SeoService } from '../core/seo.service';
   changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [RouterLink],
   template: `
-    <section class="page-hero page-hero--center">
+    <section class="dark page-hero page-hero--center">
       <div class="container container--narrow">
         <h1>{{ nf().title }}</h1>
         <p class="lead">{{ nf().text }}</p>

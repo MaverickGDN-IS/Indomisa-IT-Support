@@ -18,7 +18,7 @@ import { NotFoundPage } from './not-found.page';
   template: `
     @if (area(); as a) {
       @let ui = c().ui; @let t = c().areaTemplates;
-      <section class="page-hero">
+      <section class="dark page-hero">
         <div class="container">
           <app-breadcrumbs [items]="crumbs()" />
           <h1>{{ t.h1(a.name) }}</h1>

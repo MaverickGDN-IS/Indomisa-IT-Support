@@ -19,7 +19,7 @@ import { NotFoundPage } from './not-found.page';
   template: `
     @if (svc(); as s) {
       @let ui = c().ui;
-      <section class="page-hero">
+      <section class="dark page-hero">
         <div class="container page-hero__split">
           <div>
             <app-breadcrumbs [items]="crumbs()" />

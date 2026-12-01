@@ -151,9 +151,22 @@ export interface HomeCopy {
   servicesHeading: string;
   servicesIntro: string;
   /** Hero service + area finder. */
-  finder: { serviceLabel: string; servicePlaceholder: string; areaLabel: string; areaPlaceholder: string; submit: string };
-  /** Lead-in before the hero Call / WhatsApp buttons. */
-  talkNow: string;
+  /** Part of `h1` shown in the highlight colour (must appear verbatim in h1; the H1 stays one element). */
+  h1Highlight: string;
+  finder: {
+    title: string;
+    meta: (towns: number, services: number) => string;
+    serviceLabel: string;
+    servicePlaceholder: string;
+    areaLabel: string;
+    areaPlaceholder: string;
+    submit: string;
+  };
+  /** Sub-lines under the four trust items: base, response time, after hours, experience. */
+  trustSubs: { base: string; response: string; afterHours: string; experience: string };
+  /** H2s; processHeading / areasHeading are shown as the small kicker above them. */
+  processTitle: string;
+  areasTitle: string;
   allServicesCount: (n: number) => string;
   /** Text beside the FAQ heading. */
   faqAside: string;

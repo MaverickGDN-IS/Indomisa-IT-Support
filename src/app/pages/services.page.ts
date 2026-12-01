@@ -13,7 +13,7 @@ import { ServiceGrid } from '../shared/service-grid';
   imports: [Breadcrumbs, ServiceGrid, CtaBand],
   template: `
     @let p = c().servicesIndex;
-    <section class="page-hero">
+    <section class="dark page-hero">
       <div class="container">
         <app-breadcrumbs [items]="crumbs()" />
         <h1>{{ p.h1 }}</h1>

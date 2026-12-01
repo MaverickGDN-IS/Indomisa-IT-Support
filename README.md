@@ -38,7 +38,7 @@ All asset and page links are relative to that base, so nothing else changes betw
 | Services and areas (slugs, icons, related links, distances) | `src/content/catalog.ts` |
 | English copy | `src/content/en/` (`services.ts`, `areas.ts`, `index.ts` for pages and UI) |
 | isiZulu copy | `src/content/zu/` (same structure) |
-| Global styles ("Industry" design system: tokens, blueprint frames, components) | `src/styles.scss` |
+| Global styles (3a navy + orange system: palette, shadows, components) | `src/styles.scss` |
 | SEO tags and structured data | `src/app/core/seo.service.ts`, `src/app/core/schema.ts` |
 
 TypeScript makes sure both languages have copy for every service and area. If you add a service to `catalog.ts`, the build fails until you write its English and isiZulu copy.
@@ -66,7 +66,7 @@ For each language (`/` for English, `/zu/` for isiZulu): Home, Services, 14 serv
 - Each area page has its own local intro. This avoids "doorway page" penalties.
 - Strong internal linking: services link to areas, areas link to services, and nearby areas link to each other. Footer links reach every page.
 - `sitemap.xml` (with hreflang) and `robots.txt` are generated from the prerendered pages, so they're never out of date.
-- The site is fast: self-hosted Barlow / Barlow Condensed (latin woff2, `font-display: swap`, heading weight preloaded, files in `public/fonts/`), no images in the critical path, inline SVG icons, and analytics load only after the page renders.
+- The site is fast: self-hosted Barlow / Barlow Condensed 600+700 (latin woff2, `font-display: swap`, heading weight preloaded, files in `public/fonts/`), no images in the critical path, inline SVG icons, and analytics load only after the page renders.
 - GA4 events (when `analytics.ga4Id` is set): `click_call`, `click_whatsapp` (every tel: and WhatsApp link, site-wide) and `finder_submit` (home page service + area finder).
 - Accessibility: skip link, semantic landmarks, native `<details>` FAQs, and visible focus outlines.
 - Conversion: a sticky Call/WhatsApp bar on mobile, plus a quote form. Without a form endpoint, the form sends the enquiry through WhatsApp instead.
