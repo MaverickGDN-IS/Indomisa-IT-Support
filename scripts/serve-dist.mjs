@@ -23,8 +23,9 @@ createServer((req, res) => {
   }
   let file = normalize(join(ROOT, urlPath.slice(BASE.length - 1)));
   if (!file.startsWith(normalize(ROOT))) { res.writeHead(403).end(); return; }
-  if (existsSync(file) && statSync(file).isDirectory()) file = join(file, 'index.html');
-  else if (!extname(file) && existsSync(file + '/index.html')) file = join(file, 'index.html');
+  // Same lookup as GitHub Pages: /page → page.html first, then page/index.html
+  if (!extname(file) && existsSync(file + '.html')) file = file + '.html';
+  else if (existsSync(file) && statSync(file).isDirectory()) file = join(file, 'index.html');
   let status = 200;
   if (!existsSync(file)) { file = join(ROOT, '404.html'); status = 404; }
   res.writeHead(status, { 'Content-Type': TYPES[extname(file)] ?? 'application/octet-stream' });

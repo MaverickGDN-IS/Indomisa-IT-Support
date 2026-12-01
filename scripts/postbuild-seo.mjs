@@ -3,10 +3,12 @@
 // The prerendered HTML is the single source of truth: this script reads each
 // page's <link rel="canonical">, hreflang alternates and robots meta, then
 //   1. writes sitemap.xml (with hreflang alternates) and robots.txt
-//   2. copies /404/index.html to /404.html for static hosts
+//   2. copies /404/index.html to /404.html for static hosts, and writes a flat
+//      `page.html` next to every `page/index.html` so the no-slash URL is served
+//      directly (GitHub Pages would otherwise 301 /page to /page/)
 //   3. warns about placeholder values still present in the HTML
 import { copyFileSync, existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
-import { join, relative } from 'node:path';
+import { basename, dirname, join, relative } from 'node:path';
 
 const OUT = 'dist/indomisa-it-support/browser';
 if (!existsSync(OUT)) {
@@ -95,7 +97,17 @@ writeFileSync(
 const notFound = join(OUT, '404', 'index.html');
 if (existsSync(notFound)) copyFileSync(notFound, join(OUT, '404.html'));
 
-console.log(`[seo] sitemap.xml: ${pages.length} URLs · robots.txt · 404.html · site root ${siteRoot}`);
+// Canonical URLs have no trailing slash (e.g. /areas/durban). Static hosts map /areas/durban to
+// areas/durban.html without redirecting, so give every page a flat twin of its index.html.
+let flat = 0;
+for (const file of walk(OUT)) {
+  const dir = dirname(file);
+  if (dir === OUT || basename(dir) === '404') continue;
+  copyFileSync(file, `${dir}.html`);
+  flat++;
+}
+
+console.log(`[seo] sitemap.xml: ${pages.length} URLs · robots.txt · 404.html · ${flat} flat .html pages · site root ${siteRoot}`);
 if (hidden) console.warn('[seo] ⚠ hideFromSearch is on: every page is noindex (test deployment). Turn it off on the real domain.');
 if (warnings.size) {
   console.warn('\n[seo] ⚠ Placeholders still in the built site — update src/config/site.config.ts before launch:');
