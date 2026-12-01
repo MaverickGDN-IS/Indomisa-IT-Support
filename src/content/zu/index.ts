@@ -49,7 +49,7 @@ export const CONTENT_ZU: ContentBundle = {
         Friday: 'ULwesihlanu', Saturday: 'UMgqibelo', Sunday: 'ISonto',
       },
       followUs: 'Silandele',
-      serviceAreaNote: 'Sisebenzela iPort Shepstone, iHibiscus Coast nesiFunda sase-Ugu, KZN.',
+      serviceAreaNote: 'Sisebenzela iPort Shepstone neNingizimu Ugu lwe-KZN, ngaphakathi kuya eXopo, eKokstad naseMatatiele, naseMpumalanga Kapa kuya ePort St Johns naseMthatha.', // REVIEW
       rights: 'Wonke amalungelo agodliwe.',
       privacy: 'Inqubomgomo yobumfihlo',
       // REVIEW (native speaker): area link anchor text + base label
@@ -69,9 +69,9 @@ export const CONTENT_ZU: ContentBundle = {
       support: 'Usizo lwe-IT',
     },
     regions: {
-      south: 'IPort Shepstone neNingizimu Ugu',
-      north: 'Enyakatho nePort Shepstone',
-      inland: 'Ngaphakathi nasemaphandleni',
+      south: 'INingizimu Ugu nePondoland', // REVIEW
+      north: 'Ugu olusenyakatho kuya eXopo', // REVIEW
+      inland: 'IHarding, iKokstad neMthatha', // REVIEW
       district: 'Isifunda sonke',
     },
     form: {
@@ -129,7 +129,7 @@ export const CONTENT_ZU: ContentBundle = {
       experience: 'Amakhaya, amabhizinisi namapulazi',
     },
     processTitle: 'Kusukela ocingweni lokuqala kuze kulungiswe — ngezinyathelo ezine',
-    areasTitle: 'Uchwepheshe wakho we-IT wendawo, kusukela eMzinto kuya eHarding',
+    areasTitle: 'Uchwepheshe wakho we-IT, kusukela eNingizimu Ugu kuya eMthatha', // REVIEW
     allServicesCount: (n) => `Zonke izinsiza ezingu-${n}`,
     faqAside: 'Awuyitholi impendulo yakho? Shayela noma usithumelele i-WhatsApp — sijabule ukukusiza.',
     whyHeading: `Kungani amakhasimende aseNingizimu Ugu ekhetha i-${brand}`,
@@ -150,9 +150,9 @@ export const CONTENT_ZU: ContentBundle = {
     ],
     areasHeading: 'Izindawo esizisebenzelayo',
     areasIntro:
-      'Sisebenzela iPort Shepstone neHibiscus Coast, enyakatho kuya eHibberdene nase-Umzinto, eningizimu kuya ePort Edward, nangaphakathi kuya eHarding nesiFunda sase-Ugu.',
+      'Kusukela ePort Shepstone sihamba imizila emithathu njalo: ogwini kuya ePort Edward bese kuya ePort St Johns, enyakatho kuya ePark Rynie bese ngaphakathi kuya eXopo nase-Umzimkulu, nangomgwaqo i-N2 ngeHarding neKokstad kuya eMthatha — kanye neKokstad kuya eMatatiele.', // REVIEW
     faqs: [
-      { q: 'Nisebenzela ziphi izindawo?', a: 'Sisekelwe ePort Shepstone futhi sisebenzela iNingizimu Ugu lwe-KZN kusukela e-Umzinto nasePennington kuya ePort Edward, nezindawo zangaphakathi njengeMarburg, iGamalakhe, i-Oribi Gorge, iPaddock, i-Izingolweni neHarding.' },
+      { q: 'Nisebenzela ziphi izindawo?', a: 'Sisekelwe ePort Shepstone futhi sisebenzela yonke iNingizimu Ugu lwe-KZN kusukela ePark Rynie nase-Umzinto kuya ePort Edward, ngaphakathi kuya eHarding, eXopo, e-Umzimkulu, eKokstad naseMatatiele, naseMpumalanga Kapa ngeBizana, iFlagstaff neLusikisiki kuya ePort St Johns, nangomgwaqo i-N2 kuya eMthatha.' },
       { q: 'Nisebenza namakhaya noma amabhizinisi kuphela?', a: 'Kokubili. Sisiza abanikazi bamakhaya, abanikazi bezindlu zamaholide, amabhizinisi amancane, amapulazi, amalogi, izikole nemitholampilo.' },
       { q: 'Ningafika ngalo lolo suku?', a: 'Ezindaweni eziningi eziseduze nePort Shepstone singafika ngalo lolo suku noma ngosuku olulandelayo. Xhumana nathi ukuze uhlole.' },
       { q: 'Ngiyithola kanjani ikhotheshini?', a: 'Sishayele noma usithumelele i-WhatsApp, noma ugcwalise ifomu nendawo yakho nalokho okudingayo.' },
@@ -172,10 +172,10 @@ export const CONTENT_ZU: ContentBundle = {
   areasIndex: {
     metaTitle: `Izindawo Esizisebenzelayo | Ochwepheshe be-IT KZN | ${brand}`,
     metaDescription:
-      'Ochwepheshe be-IT, fibre, Wi-Fi ne-CCTV ePort Shepstone, eMargate, eShelly Beach, e-Uvongo, eHibberdene, ePort Edward, eHarding nesiFunda sase-Ugu.',
-    h1: 'Izindawo Esizisebenzelayo eNingizimu Ugu lwe-KZN',
+      'Ochwepheshe be-IT, fibre, Wi-Fi ne-CCTV ePort Shepstone, eMargate, eHibberdene, eXopo, eKokstad, eMatatiele, eBizana, eLusikisiki, ePort St Johns, eMthatha nasemadolobheni aphakathi.',
+    h1: 'Izindawo Esizisebenzelayo: iNingizimu Ugu, iKZN eseningizimu neMpumalanga Kapa', // REVIEW
     intro: [
-      'Sisekelwe ePort Shepstone futhi sihamba kuso sonke isiFunda sase-Ugu — ogwini nangaphakathi. Khetha indawo yakho ngezansi.',
+      'Sisekelwe ePort Shepstone futhi sihamba imizila ejwayelekile ogwini, ngaphakathi eningizimu ye-KZN naseMpumalanga Kapa. Amadolobha akude avakashelwa ngezinsuku zomzila ezihleliwe ukuze izindleko zibe phansi. Khetha indawo yakho ngezansi.', // REVIEW
       'Awuyiboni indawo yakho? Kungenzeka siyayisebenzela. Xhumana nathi.',
     ],
   },
@@ -252,13 +252,15 @@ export const CONTENT_ZU: ContentBundle = {
 
   areaTemplates: {
     metaTitle: (town) => `Uchwepheshe we-IT ${loc(town)} | Fibre, Wi-Fi ne-CCTV | ${brand}`,
-    metaDescription: (town) =>
-      `Ochwepheshe be-IT nenethiwekhi ${loc(town)}, KZN. I-fibre, ukusetha i-Wi-Fi ne-router, i-VSAT, izintambo, i-CCTV nosizo lwe-IT. Shayela noma i-WhatsApp.`,
+    metaDescription: (town, province) =>
+      `Ochwepheshe be-IT nenethiwekhi ${loc(town)}, ${province === 'Eastern Cape' ? 'eMpumalanga Kapa' : 'KZN'}. I-fibre, ukusetha i-Wi-Fi ne-router, i-VSAT, izintambo, i-CCTV nosizo lwe-IT. Shayela noma i-WhatsApp.`,
     h1: (town) => `Izinsiza zochwepheshe be-IT neNethiwekhi ${loc(town)}`,
     faqs: (town, km) => [
       {
         q: `Niyeza yini ${loc(town)}?`,
-        a: km
+        a: km && km > 120
+          ? `Yebo. ${subj(town)} icishe ibe ngama-${km} km ukusuka ePort Shepstone futhi isemzileni wethu ojwayelekile. Ukuvakasha kuhlelwa ngezinsuku zomzila ukuze izindleko zohambo zibe phansi — sikutshela usuku nemali yokuza kusengaphambili.` // REVIEW
+          : km
           ? `Yebo. ${subj(town)} icishe ibe ngama-${km} km ukusuka ePort Shepstone futhi iyingxenye yendawo esiyisebenzelayo njalo. Sikutshela imali yokuza kusengaphambili.`
           : `Yebo. ${subj(town)} iyingxenye yendawo yethu eyinhloko, ngakho singafika ngokushesha.`,
       },

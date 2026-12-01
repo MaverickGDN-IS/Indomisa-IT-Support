@@ -146,6 +146,124 @@ export const AREAS_EN: Record<AreaSlug, AreaCopy> = {
       'We install satellite internet and LTE antenna systems for farms and rural sites, and provide network cabling, Wi-Fi and IT support for businesses and offices in town. Visits are scheduled so travel stays cost-effective.',
     ],
   },
+  // ---- Route 1 extension: Pondoland, Eastern Cape -------------------------
+  'bizana': {
+    summary: 'LTE antennas, satellite internet, UPS backup and business IT in Bizana and surrounding villages.',
+    intro: [
+      'Bizana (Mbizana) is the first major Eastern Cape town on our coastal route, inland from Port Edward. Shops, offices, schools and clinics in town rely on LTE and fixed-wireless connections that can be unreliable, especially in bad weather or during load-shedding.',
+      'We install external LTE antennas and routers, set up satellite internet where mobile signal will not reach, and add UPS backup so card machines, cameras and Wi-Fi keep working. Visits are planned along our Port Edward route to keep travel costs fair.',
+    ],
+  },
+  'flagstaff': {
+    summary: 'Satellite and LTE internet, computer repairs and power backup for Flagstaff.',
+    intro: [
+      'Flagstaff sits between Bizana and Lusikisiki in the Ingquza Hill area, surrounded by rural villages where fibre is not available and mobile signal varies from hill to valley.',
+      'We help homes, schools, spazas and small businesses get dependable internet with satellite (VSAT) systems or properly aimed LTE antennas, repair and set up computers and laptops, and add battery backup so connections survive power cuts.',
+    ],
+  },
+  'lusikisiki': {
+    summary: 'Business IT, LTE connectivity, CCTV and computer repairs for busy Lusikisiki.',
+    intro: [
+      'Lusikisiki is a busy commercial town and a hub for the surrounding Ingquza Hill villages. Retailers, offices, pharmacies and service businesses here need stable internet for payments, ordering and staff, plus cameras to protect stock.',
+      'We install and support small business networks, LTE routers with external antennas, CCTV with phone viewing and UPS backup, and repair desktops and laptops — on scheduled visits along our coastal route.',
+    ],
+  },
+  'port-st-johns': {
+    summary: 'Satellite internet, guest-house Wi-Fi and signal fixes for Port St Johns on the Wild Coast.',
+    intro: [
+      'Port St Johns, at the mouth of the Umzimvubu River on the Wild Coast, is surrounded by steep hills that block mobile signal in many places. Guest houses, backpackers and homes often struggle with patchy LTE.',
+      'We run signal investigations to find the best option for each property, install satellite internet where needed, and set up guest Wi-Fi that covers rooms, decks and gardens — with battery backup for load-shedding. Visits are scheduled as the furthest stop on our coastal route.',
+    ],
+  },
+
+  // ---- Route 2 + 4: N2 inland to Mthatha, Kokstad to Matatiele -------------
+  'kokstad': {
+    summary: 'Business networks, fibre, CCTV and IT support in Kokstad and East Griqualand.',
+    intro: [
+      'Kokstad is the commercial centre of East Griqualand on the N2, with offices, retailers, schools, farms and government services that all depend on reliable connectivity.',
+      'We set up and support business networks and Wi-Fi, fibre and LTE connections, structured cabling and CCTV in town, and satellite or LTE antenna solutions for farms in the surrounding area. Kokstad is also the starting point of our Matatiele route.',
+    ],
+  },
+  'matatiele': {
+    summary: 'Satellite and LTE internet, CCTV and business IT for Matatiele and nearby farms.',
+    intro: [
+      'Matatiele lies in the foothills of the Drakensberg near the Lesotho border, reached from Kokstad. Farms and rural homes in the area often sit beyond good mobile coverage, while businesses in town need dependable internet and security.',
+      'We install satellite internet and high-gain LTE antennas, secure camera systems with remote viewing, and office networks and Wi-Fi for local businesses. Visits are planned via Kokstad to keep call-out costs reasonable.',
+    ],
+  },
+  'mount-ayliff': {
+    summary: 'LTE antennas, computer repairs and business IT support in Mount Ayliff.',
+    intro: [
+      'Mount Ayliff is an N2 town in the Umzimvubu area serving a wide ring of rural villages. Government offices, schools, shops and clinics here need computers that work and internet that stays up.',
+      'We install routers with external LTE antennas to improve signal, repair and set up computers and printers, set up small office networks and add UPS backup — on scheduled visits along our N2 route.',
+    ],
+  },
+  'mount-frere': {
+    summary: 'Business IT, LTE connectivity, CCTV and computer support for Mount Frere.',
+    intro: [
+      'Mount Frere (KwaBhaca) is a busy N2 town and trading centre for the surrounding Umzimvubu villages, with shops, banks, offices and schools in a compact town centre.',
+      'We help businesses with networks and Wi-Fi, LTE failover, CCTV and point-of-sale connectivity, and help schools and offices keep their computers running. Visits are booked along our N2 route between Kokstad and Mthatha.',
+    ],
+  },
+  'qumbu': {
+    summary: 'Satellite and LTE internet, computer repairs and power backup for Qumbu.',
+    intro: [
+      'Qumbu, in the Mhlontlo area between Mount Frere and Tsolo, is surrounded by rural communities where fibre is unavailable and mobile signal can be weak.',
+      'We set up satellite internet and LTE antenna systems for homes, schools and businesses, repair and maintain computers, and install battery backup so connectivity keeps going during power cuts.',
+    ],
+  },
+  'tsolo': {
+    summary: 'LTE and satellite connectivity, computer support and small business IT in Tsolo.',
+    intro: [
+      'Tsolo, just before Mthatha on our N2 route, serves rural villages and agricultural institutions where reliable internet is essential for learning and admin.',
+      'We install and align LTE antennas, set up satellite internet where needed, network classrooms and offices, and repair and maintain computers and laptops.',
+    ],
+  },
+  'mthatha': {
+    summary: 'Business networks, fibre, cabling and CCTV in Mthatha — the end of our N2 route.',
+    intro: [
+      'Mthatha is the largest city on our routes and the business hub of the OR Tambo region, home to government departments, Walter Sisulu University, hospitals, retailers and a wide range of offices.',
+      'We provide office networks and structured cabling, fibre and LTE connections, Wi-Fi coverage, CCTV and ongoing IT support for businesses and organisations, with visits scheduled as the furthest point of our N2 route.',
+    ],
+  },
+
+  // ---- Route 3: north coast, then inland to Ixopo and Umzimkulu ------------
+  'mtwalume': {
+    summary: 'LTE antennas, Wi-Fi and signal fixes for Mtwalume homes and holiday houses.',
+    intro: [
+      'Mtwalume is a small coastal village between Hibberdene and Pennington, with holiday homes near the river mouth and rural communities inland where signal can drop off quickly.',
+      'We find the cause of weak or unstable connections, install external LTE antennas and mesh Wi-Fi, and add battery backup so routers keep running through load-shedding.',
+    ],
+  },
+  'park-rynie': {
+    summary: 'Fibre, Wi-Fi, CCTV and business IT for Park Rynie homes and its industrial area.',
+    intro: [
+      'Park Rynie, next to Scottburgh in the Umdoni area, combines residential streets and holiday homes with an industrial area of workshops, warehouses and factories.',
+      'For businesses we install network cabling, Wi-Fi across large buildings and yards, CCTV and IT support; for homeowners we handle fibre cutovers, router setup and whole-home Wi-Fi.',
+    ],
+  },
+  'high-flats': {
+    summary: 'Satellite internet, LTE antennas and power backup for High Flats farms and homes.',
+    intro: [
+      'High Flats is a farming village on the road from Umzinto to Ixopo, with timber, sugar and cattle farms spread across rolling hills where mobile signal is inconsistent.',
+      'We install satellite (VSAT) internet and long-range LTE antennas, link farm buildings with outdoor Wi-Fi, and add UPS backup — planned along our Ixopo route.',
+    ],
+  },
+  'ixopo': {
+    summary: 'Business IT, LTE connectivity, CCTV and satellite internet for Ixopo and surrounds.',
+    intro: [
+      'Ixopo is the main town of the Ubuhlebezwe area, serving surrounding farms, schools and communities with shops, offices and agricultural businesses.',
+      'We set up office networks and Wi-Fi, LTE and satellite connections, CCTV for businesses and farms, and support computers and backups for local organisations.',
+    ],
+  },
+  'umzimkulu': {
+    summary: 'LTE connectivity, computer repairs and business IT support in Umzimkulu.',
+    intro: [
+      'Umzimkulu sits on the Umzimkulu River near the Eastern Cape border and is the end of our Ixopo route, serving a large rural area of villages, schools and small businesses.',
+      'We install LTE routers and antennas to improve signal, repair and set up computers, network small offices and add UPS backup so equipment keeps working through power cuts.',
+    ],
+  },
+
   'ugu-district': {
     summary: 'Coverage across the Ugu District — coastal towns, inland communities and farms.',
     intro: [

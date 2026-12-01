@@ -192,7 +192,7 @@ export interface AboutCopy extends PageCopy {
 
 export interface AreaPageTemplates {
   metaTitle: (town: string) => string;
-  metaDescription: (town: string) => string;
+  metaDescription: (town: string, province: Province) => string;
   h1: (town: string) => string;
   faqs: (town: string, km: number | null) => Faq[];
 }
@@ -251,6 +251,25 @@ export type AreaSlug =
   | 'paddock'
   | 'izingolweni'
   | 'harding'
+  // Route 1 extension (Eastern Cape)
+  | 'bizana'
+  | 'flagstaff'
+  | 'lusikisiki'
+  | 'port-st-johns'
+  // Route 2 (N2 inland) + Route 4
+  | 'kokstad'
+  | 'matatiele'
+  | 'mount-ayliff'
+  | 'mount-frere'
+  | 'qumbu'
+  | 'tsolo'
+  | 'mthatha'
+  // Route 3 (north coast + inland to Ixopo)
+  | 'mtwalume'
+  | 'park-rynie'
+  | 'high-flats'
+  | 'ixopo'
+  | 'umzimkulu'
   | 'ugu-district';
 
 export interface ServiceMeta {
@@ -262,14 +281,20 @@ export interface ServiceMeta {
   featured: boolean;
 }
 
+export type Province = 'KwaZulu-Natal' | 'Eastern Cape';
+
 export interface AreaMeta {
   slug: AreaSlug;
   name: string;
+  /** Route group: south = Route 1 (coast to Port St Johns), north = Route 3 (to Ixopo/Umzimkulu),
+   *  inland = Route 2 + 4 (N2 to Mthatha, Kokstad to Matatiele), district = Ugu-wide page. */
   region: 'south' | 'north' | 'inland' | 'district';
   /** Approximate road distance from Port Shepstone CBD; null for the HQ / district page. */
   distanceKm: number | null;
   /** Local municipality, for schema `containedInPlace`. */
   municipality: string;
+  /** Province (several route towns are in the Eastern Cape). */
+  province: Province;
   popularServices: ServiceSlug[];
   nearby: AreaSlug[];
 }

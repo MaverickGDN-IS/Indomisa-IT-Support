@@ -138,7 +138,7 @@ export class HomePage {
   protected readonly wa = computed(() => whatsappLink(this.lang()));
   protected readonly areasAction = computed(() => baseHref(this.lang(), '/areas'));
   protected readonly serviceCount = SERVICES.length;
-  protected readonly areaCount = AREAS.length;
+  protected readonly areaCount = AREAS.filter((a) => a.region !== 'district').length;
   /** Split the H1 around the highlight phrase (falls back to plain text if it is not found). */
   protected readonly h1Parts = computed(() => {
     const { h1, h1Highlight } = this.c().home;

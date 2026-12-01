@@ -121,7 +121,7 @@ export class AreaDetailPage {
         lang,
         path,
         title: c.areaTemplates.metaTitle(a.name),
-        description: c.areaTemplates.metaDescription(a.name),
+        description: c.areaTemplates.metaDescription(a.name, a.province),
         schema: [
           ...a.popularServices.map((s) => serviceSchema(lang, s, c.services[s], a)),
           faqSchema(this.faqs()),

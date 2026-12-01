@@ -220,6 +220,6 @@ export const SITE_CONFIG: SiteConfig = {
     schemaType: ['LocalBusiness', 'ProfessionalService'],
     priceRange: 'R',
     foundingYear: '',
-    serviceRadiusKm: 90,
+    serviceRadiusKm: 350, // furthest route town (Mthatha) is ~340 km by road
   },
 };

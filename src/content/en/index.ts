@@ -42,7 +42,7 @@ export const CONTENT_EN: ContentBundle = {
         Friday: 'Friday', Saturday: 'Saturday', Sunday: 'Sunday',
       },
       followUs: 'Follow us',
-      serviceAreaNote: 'Serving Port Shepstone, the Hibiscus Coast and the wider Ugu District, KZN.',
+      serviceAreaNote: 'Serving Port Shepstone and the KZN South Coast, inland to Ixopo, Kokstad and Matatiele, and the Eastern Cape to Port St Johns and Mthatha.',
       rights: 'All rights reserved.',
       privacy: 'Privacy policy',
       areaLink: (town) => `IT technician ${town}`,
@@ -61,9 +61,9 @@ export const CONTENT_EN: ContentBundle = {
       support: 'IT support',
     },
     regions: {
-      south: 'Port Shepstone & South Coast',
-      north: 'North of Port Shepstone',
-      inland: 'Inland & rural',
+      south: 'South Coast & Pondoland',
+      north: 'North Coast to Ixopo',
+      inland: 'Harding, Kokstad & Mthatha',
       district: 'District-wide',
     },
     form: {
@@ -120,7 +120,7 @@ export const CONTENT_EN: ContentBundle = {
       experience: 'Homes, businesses and farms',
     },
     processTitle: 'From first call to fixed — in four steps',
-    areasTitle: 'Your local IT technician, from Umzinto to Harding',
+    areasTitle: 'Your IT technician, from the South Coast to Mthatha',
     allServicesCount: (n) => `All ${n} services`,
     faqAside: 'Can\x27t find your answer? Call or WhatsApp us — we are happy to help.',
     whyHeading: `Why South Coast customers choose ${brand}`,
@@ -141,9 +141,9 @@ export const CONTENT_EN: ContentBundle = {
     ],
     areasHeading: 'Areas we serve',
     areasIntro:
-      'We cover Port Shepstone and the Hibiscus Coast, north to Hibberdene and Umzinto, south to Port Edward, and inland to Harding and the wider Ugu District.',
+      'From our Port Shepstone base we travel three regular routes: down the coast to Port Edward and on to Port St Johns, up the coast to Park Rynie and inland to Ixopo and Umzimkulu, and along the N2 through Harding and Kokstad to Mthatha — plus Kokstad to Matatiele.',
     faqs: [
-      { q: 'Which areas do you cover?', a: 'We are based in Port Shepstone and cover the KZN South Coast from Umzinto and Pennington to Port Edward, plus inland areas including Marburg, Gamalakhe, Oribi Gorge, Paddock, Izingolweni and Harding.' },
+      { q: 'Which areas do you cover?', a: 'We are based in Port Shepstone and cover the whole KZN South Coast from Park Rynie and Umzinto to Port Edward, inland to Harding, Ixopo, Umzimkulu, Kokstad and Matatiele, and into the Eastern Cape via Bizana, Flagstaff and Lusikisiki to Port St Johns, and along the N2 to Mthatha.' },
       { q: 'Do you work with homes or only businesses?', a: 'Both. We help homeowners, holiday-home owners, small businesses, farms, lodges, schools and clinics.' },
       { q: 'Can you come out the same day?', a: 'For most areas close to Port Shepstone we can offer same-day or next-day call-outs, depending on availability. Contact us to check.' },
       { q: 'How do I get a quote?', a: 'Call or WhatsApp us, or fill in the contact form with your area and what you need. We will reply with an upfront quote or arrange a site visit for larger jobs.' },
@@ -161,12 +161,12 @@ export const CONTENT_EN: ContentBundle = {
   },
 
   areasIndex: {
-    metaTitle: `Areas We Serve | IT Technicians KZN South Coast | ${brand}`,
+    metaTitle: `Areas We Serve | IT Technicians South Coast, Kokstad & Mthatha | ${brand}`,
     metaDescription:
-      'IT, fibre, Wi-Fi and CCTV technicians serving Port Shepstone, Margate, Shelly Beach, Uvongo, Hibberdene, Port Edward, Harding and the wider Ugu District.',
-    h1: 'Areas We Serve on the KZN South Coast',
+      'IT, fibre, Wi-Fi and CCTV technicians serving Port Shepstone, Margate, Hibberdene, Ixopo, Kokstad, Matatiele, Bizana, Lusikisiki, Port St Johns, Mthatha and towns in between.',
+    h1: 'Areas We Serve: South Coast, Southern KZN & Eastern Cape',
     intro: [
-      'We are based in Port Shepstone and travel across the Ugu District — along the coast and inland. Choose your area below to see the services most requested there.',
+      'We are based in Port Shepstone and travel regular routes along the coast, inland through southern KZN and into the Eastern Cape. Towns further out are visited on planned route days to keep call-out costs fair. Choose your area below to see the services most requested there.',
       'Don\'t see your town? We probably still cover it. Contact us with your location.',
     ],
   },
@@ -195,7 +195,7 @@ export const CONTENT_EN: ContentBundle = {
       {
         heading: 'Who we help',
         body: [
-          'Homeowners and holiday-home owners, small businesses and shops, guest houses and lodges, farms and rural properties, schools, clinics and community organisations — from Umzinto to Port Edward and inland to Harding.',
+          'Homeowners and holiday-home owners, small businesses and shops, guest houses and lodges, farms and rural properties, schools, clinics and community organisations — along the South Coast and inland to Kokstad, Ixopo and Mthatha.',
         ],
       },
     ],
@@ -263,13 +263,15 @@ export const CONTENT_EN: ContentBundle = {
 
   areaTemplates: {
     metaTitle: (town) => `IT Technician ${town} | Fibre, Wi-Fi & CCTV | ${brand}`,
-    metaDescription: (town) =>
-      `IT and network technicians in ${town}, KZN. Fibre cutovers, Wi-Fi and router setup, VSAT, cabling, CCTV and on-site IT support. Call or WhatsApp for a quote.`,
+    metaDescription: (town, province) =>
+      `IT and network technicians in ${town}, ${province === 'Eastern Cape' ? 'Eastern Cape' : 'KZN'}. Fibre cutovers, Wi-Fi and router setup, VSAT, cabling, CCTV and on-site IT support. Call or WhatsApp for a quote.`,
     h1: (town) => `IT Technician and Network Services in ${town}`,
     faqs: (town, km) => [
       {
         q: `Do you offer call-outs to ${town}?`,
-        a: km
+        a: km && km > 120
+          ? `Yes. ${town} is about ${km} km from our Port Shepstone base and is on one of our regular routes. Visits are planned on route days to keep travel costs fair — we confirm the date and call-out cost upfront.`
+          : km
           ? `Yes. ${town} is about ${km} km from our Port Shepstone base and is part of our regular service area. We confirm the call-out cost upfront.`
           : `Yes. ${town} is part of our core service area, so we can usually offer fast call-outs.`,
       },

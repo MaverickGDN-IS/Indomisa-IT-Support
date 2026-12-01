@@ -8,7 +8,7 @@ import { BrandLogo } from './brand-logo';
 import { Icon } from './icon';
 
 /** Main towns linked from every page (all areas stay one click away via /areas). */
-const FOOTER_AREAS: AreaSlug[] = ['port-shepstone', 'margate', 'shelly-beach', 'hibberdene', 'harding'];
+const FOOTER_AREAS: AreaSlug[] = ['port-shepstone', 'margate', 'ixopo', 'kokstad', 'mthatha'];
 
 @Component({
   selector: 'app-site-footer',

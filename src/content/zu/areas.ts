@@ -142,6 +142,125 @@ export const AREAS_ZU: Record<AreaSlug, AreaCopy> = {
       'Sifaka i-inthanethi ye-satellite nezinhlelo ze-antenna ye-LTE emapulazini, futhi sinikeze izintambo zenethiwekhi, i-Wi-Fi nosizo lwe-IT emabhizinisini asedolobheni. Ukuvakasha kuyahlelwa ukuze izindleko zohambo zibe phansi.',
     ],
   },
+  // REVIEW (native speaker): route towns added Dec 2026
+  // ---- Umzila 1: iPondoland, eMpumalanga Kapa -----------------------------
+  'bizana': {
+    summary: 'Ama-antenna e-LTE, i-inthanethi ye-satellite, i-UPS ne-IT yamabhizinisi eBizana nasemaphandleni aseduze.',
+    intro: [
+      'IBizana (iMbizana) yidolobha lokuqala elikhulu laseMpumalanga Kapa emzileni wethu wogu, ngaphakathi kusuka ePort Edward. Izitolo, amahhovisi, izikole nemitholampilo kuthembele ku-LTE okungathembekile, ikakhulukazi uma isimo sezulu sibi noma kunokucishwa kukagesi.',
+      'Sifaka ama-antenna e-LTE angaphandle nama-router, i-inthanethi ye-satellite lapho isiginali yeselula ingafiki khona, kanye ne-UPS ukuze imishini yamakhadi, amakhamera ne-Wi-Fi kuqhubeke kusebenza. Ukuvakasha kuhlelwa emzileni wethu wasePort Edward ukuze izindleko zohambo zibe phansi.',
+    ],
+  },
+  'flagstaff': {
+    summary: 'I-inthanethi ye-satellite ne-LTE, ukulungiswa kwamakhompyutha ne-UPS eFlagstaff.',
+    intro: [
+      'IFlagstaff iphakathi kweBizana neLusikisiki endaweni yase-Ingquza Hill, izungezwe yimizana yasemaphandleni lapho i-fibre ingekho khona futhi isiginali yeselula ishintsha kusuka egqumeni kuya esigodini.',
+      'Sisiza amakhaya, izikole, izitolo namabhizinisi amancane ukuthola i-inthanethi ethembekile nge-satellite (VSAT) noma ama-antenna e-LTE aqondiswe kahle, silungise amakhompyutha nama-laptop, futhi sifake amabhethri okugcina ukuze uxhumano luqhubeke uma ugesi ucishiwe.',
+    ],
+  },
+  'lusikisiki': {
+    summary: 'I-IT yamabhizinisi, i-LTE, i-CCTV nokulungiswa kwamakhompyutha eLusikisiki.',
+    intro: [
+      'ILusikisiki yidolobha lezohwebo elimatasa futhi liyisikhungo semizana yase-Ingquza Hill. Izitolo, amahhovisi namakhemisi lapha adinga i-inthanethi ezinzile yokukhokha nokuoda, kanye namakhamera okuvikela impahla.',
+      'Sifaka futhi sisekele amanethiwekhi amabhizinisi amancane, ama-router e-LTE anama-antenna angaphandle, i-CCTV ebukwa ocingweni ne-UPS, futhi silungisa amakhompyutha — ngokuvakasha okuhleliwe emzileni wethu wogu.',
+    ],
+  },
+  'port-st-johns': {
+    summary: 'I-inthanethi ye-satellite, i-Wi-Fi yezindlu zezivakashi nokulungisa isiginali ePort St Johns.',
+    intro: [
+      'IPort St Johns, emlonyeni woMfula uMzimvubu eWild Coast, izungezwe amagquma aphakeme avimba isiginali yeselula ezindaweni eziningi. Izindlu zezivakashi namakhaya kuvame ukuba ne-LTE engazinzile.',
+      'Sihlola isiginali ukuze sithole indlela engcono kuleyo ndawo, sifake i-inthanethi ye-satellite lapho kudingeka khona, futhi sisethe i-Wi-Fi yezivakashi efinyelela emakamelweni nasezingadini — namabhethri okugcina. Ukuvakasha kuhlelwa njengendawo ekude kakhulu emzileni wethu wogu.',
+    ],
+  },
+
+  // ---- Umzila 2 no-4: i-N2 ukuya eMthatha, iKokstad ukuya eMatatiele -------
+  'kokstad': {
+    summary: 'Amanethiwekhi amabhizinisi, i-fibre, i-CCTV nosizo lwe-IT eKokstad nase-East Griqualand.',
+    intro: [
+      'IKokstad yisikhungo sezohwebo sase-East Griqualand emgwaqweni i-N2, inamahhovisi, izitolo, izikole, amapulazi nezinsiza zikahulumeni konke okudinga ukuxhumana okuthembekile.',
+      'Sisetha futhi sisekele amanethiwekhi amabhizinisi ne-Wi-Fi, uxhumano lwe-fibre ne-LTE, izintambo zenethiwekhi ne-CCTV edolobheni, kanye ne-satellite noma ama-antenna e-LTE emapulazini aseduze. IKokstad futhi iyisiqalo somzila wethu oya eMatatiele.',
+    ],
+  },
+  'matatiele': {
+    summary: 'I-inthanethi ye-satellite ne-LTE, i-CCTV ne-IT yamabhizinisi eMatatiele nasemapulazini aseduze.',
+    intro: [
+      'IMatatiele isezansi kweDrakensberg eduze nomngcele waseLesotho, futhi ifinyelelwa kusuka eKokstad. Amapulazi namakhaya asemaphandleni avame ukuba ngaphandle kwesiginali enhle yeselula, kanti amabhizinisi edolobheni adinga i-inthanethi nokuphepha okuthembekile.',
+      'Sifaka i-inthanethi ye-satellite nama-antenna e-LTE anamandla, izinhlelo zamakhamera ezibukwa ukude, namanethiwekhi ehhovisi ne-Wi-Fi yamabhizinisi endawo. Ukuvakasha kuhlelwa ngeKokstad ukuze izindleko zibe phansi.',
+    ],
+  },
+  'mount-ayliff': {
+    summary: 'Ama-antenna e-LTE, ukulungiswa kwamakhompyutha nosizo lwe-IT yamabhizinisi eMount Ayliff.',
+    intro: [
+      'IMount Ayliff yidolobha elisemgwaqweni i-N2 endaweni yase-Umzimvubu, elisebenzela imizana eminingi yasemaphandleni. Amahhovisi kahulumeni, izikole, izitolo nemitholampilo lapha kudinga amakhompyutha asebenzayo ne-inthanethi ehlala ikhona.',
+      'Sifaka ama-router anama-antenna e-LTE angaphandle ukuthuthukisa isiginali, silungise futhi sisethe amakhompyutha nama-printer, sisethe amanethiwekhi amahhovisi amancane futhi sifake i-UPS — ngokuvakasha okuhleliwe emzileni wethu we-N2.',
+    ],
+  },
+  'mount-frere': {
+    summary: 'I-IT yamabhizinisi, i-LTE, i-CCTV nosizo lwamakhompyutha eMount Frere.',
+    intro: [
+      'IMount Frere (KwaBhaca) yidolobha elimatasa elisemgwaqweni i-N2 futhi liyisikhungo sezohwebo semizana yase-Umzimvubu, linezitolo, amabhange, amahhovisi nezikole maphakathi nedolobha.',
+      'Sisiza amabhizinisi ngamanethiwekhi ne-Wi-Fi, i-LTE yokwesekela, i-CCTV nokuxhumana kwemishini yokukhokha, futhi sisiza izikole namahhovisi ukugcina amakhompyutha esebenza. Ukuvakasha kubhukwa emzileni wethu we-N2 phakathi kweKokstad neMthatha.',
+    ],
+  },
+  'qumbu': {
+    summary: 'I-inthanethi ye-satellite ne-LTE, ukulungiswa kwamakhompyutha ne-UPS eQumbu.',
+    intro: [
+      'IQumbu, endaweni yaseMhlontlo phakathi kweMount Frere neTsolo, izungezwe yimiphakathi yasemaphandleni lapho i-fibre ingekho futhi isiginali yeselula ingaba buthaka.',
+      'Sisetha i-inthanethi ye-satellite nezinhlelo zama-antenna e-LTE emakhaya, ezikoleni nasemabhizinisini, silungise futhi sinakekele amakhompyutha, futhi sifake amabhethri okugcina ukuze uxhumano luqhubeke uma ugesi ucishiwe.',
+    ],
+  },
+  'tsolo': {
+    summary: 'Uxhumano lwe-LTE ne-satellite, usizo lwamakhompyutha ne-IT yamabhizinisi amancane eTsolo.',
+    intro: [
+      'ITsolo, ngaphambi kweMthatha emzileni wethu we-N2, isebenzela imizana yasemaphandleni nezikhungo zezolimo lapho i-inthanethi ethembekile ibalulekile ekufundeni nasekuphathweni.',
+      'Sifaka futhi siqondise ama-antenna e-LTE, sisethe i-inthanethi ye-satellite lapho kudingeka khona, sixhumanise amakilasi namahhovisi, futhi silungise amakhompyutha nama-laptop.',
+    ],
+  },
+  'mthatha': {
+    summary: 'Amanethiwekhi amabhizinisi, i-fibre, izintambo ne-CCTV eMthatha — ekugcineni komzila wethu we-N2.',
+    intro: [
+      'IMthatha yidolobha elikhulu kunawo wonke emizileni yethu futhi iyisikhungo sezamabhizinisi esifundeni sase-OR Tambo, inemikhakha kahulumeni, iWalter Sisulu University, izibhedlela, izitolo namahhovisi amaningi.',
+      'Sinikeza amanethiwekhi amahhovisi nezintambo, uxhumano lwe-fibre ne-LTE, i-Wi-Fi, i-CCTV nosizo lwe-IT oluqhubekayo emabhizinisini nasezinhlanganweni, ngokuvakasha okuhleliwe njengendawo ekude kakhulu emzileni wethu we-N2.',
+    ],
+  },
+
+  // ---- Umzila 3: ugu olusenyakatho, bese kuya ngaphakathi eXopo nase-Umzimkulu --
+  'mtwalume': {
+    summary: 'Ama-antenna e-LTE, i-Wi-Fi nokulungisa isiginali emakhaya nasezindlini zamaholide eMtwalume.',
+    intro: [
+      'IMtwalume yidolobhana elincane elisogwini phakathi kweHibberdene nePennington, linezindlu zamaholide eduze nomlomo womfula kanye nemiphakathi yasemaphandleni ngaphakathi lapho isiginali yehla ngokushesha.',
+      'Sithola imbangela yokuxhumana okubuthaka noma okungazinzile, sifake ama-antenna e-LTE angaphandle ne-mesh Wi-Fi, futhi sengeze amabhethri okugcina ukuze ama-router aqhubeke esebenza uma ugesi ucishiwe.',
+    ],
+  },
+  'park-rynie': {
+    summary: 'I-fibre, i-Wi-Fi, i-CCTV ne-IT yamabhizinisi emakhaya nasendaweni yezimboni ePark Rynie.',
+    intro: [
+      'IPark Rynie, eduze kweScottburgh endaweni yase-Umdoni, ihlanganisa imigwaqo yokuhlala nezindlu zamaholide nendawo yezimboni enezinkundla zokusebenzela, izinqolobane nezimboni.',
+      'Emabhizinisini sifaka izintambo zenethiwekhi, i-Wi-Fi ezakhiweni ezinkulu nasemagcekeni, i-CCTV nosizo lwe-IT; emakhaya sisingatha ukushintshela ku-fibre, ukusetha i-router ne-Wi-Fi yendlu yonke.',
+    ],
+  },
+  'high-flats': {
+    summary: 'I-inthanethi ye-satellite, ama-antenna e-LTE ne-UPS emapulazini nasemakhaya aseHigh Flats.',
+    intro: [
+      'IHigh Flats yidolobhana lezolimo emgwaqweni osuka e-Umzinto uya eXopo, linamapulazi amahlathi, kashukela nezinkomo asakazeke emagqumeni lapho isiginali yeselula ingazinzile.',
+      'Sifaka i-inthanethi ye-satellite (VSAT) nama-antenna e-LTE afinyelela kude, sixhumanise izakhiwo zepulazi nge-Wi-Fi yangaphandle, futhi sifake i-UPS — kuhlelwe emzileni wethu waseXopo.',
+    ],
+  },
+  'ixopo': {
+    summary: 'I-IT yamabhizinisi, i-LTE, i-CCTV ne-inthanethi ye-satellite eXopo nasezindaweni ezizungezile.',
+    intro: [
+      'IXopo yidolobha elikhulu lendawo yase-Ubuhlebezwe, elisebenzela amapulazi, izikole nemiphakathi ezungezile ngezitolo, amahhovisi namabhizinisi ezolimo.',
+      'Sisetha amanethiwekhi ehhovisi ne-Wi-Fi, uxhumano lwe-LTE ne-satellite, i-CCTV yamabhizinisi namapulazi, futhi sisekela amakhompyutha nokugcinwa kwedatha ezinhlanganweni zendawo.',
+    ],
+  },
+  'umzimkulu': {
+    summary: 'Uxhumano lwe-LTE, ukulungiswa kwamakhompyutha nosizo lwe-IT yamabhizinisi e-Umzimkulu.',
+    intro: [
+      'I-Umzimkulu isoMfula uMzimkulu eduze nomngcele waseMpumalanga Kapa futhi iwukuphela komzila wethu waseXopo, isebenzela indawo enkulu yasemaphandleni enemizana, izikole namabhizinisi amancane.',
+      'Sifaka ama-router e-LTE nama-antenna ukuthuthukisa isiginali, silungise futhi sisethe amakhompyutha, sixhumanise amahhovisi amancane futhi sifake i-UPS ukuze imishini iqhubeke isebenza uma ugesi ucishiwe.',
+    ],
+  },
+
   'ugu-district': {
     summary: 'Sisebenza kuso sonke isiFunda sase-Ugu — amadolobha asogwini, imiphakathi yangaphakathi namapulazi.',
     intro: [
