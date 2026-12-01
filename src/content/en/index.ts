@@ -42,7 +42,7 @@ export const CONTENT_EN: ContentBundle = {
         Friday: 'Friday', Saturday: 'Saturday', Sunday: 'Sunday',
       },
       followUs: 'Follow us',
-      serviceAreaNote: 'Serving Port Shepstone and the KZN South Coast, inland to Ixopo, Kokstad and Matatiele, and the Eastern Cape to Port St Johns and Mthatha.',
+      serviceAreaNote: 'Serving Port Shepstone and the KZN South Coast up to Durban, inland to Ixopo, Kokstad and Matatiele, and the Eastern Cape to Port St Johns and Mthatha.',
       rights: 'All rights reserved.',
       privacy: 'Privacy policy',
       areaLink: (town) => `IT technician ${town}`,
@@ -141,9 +141,9 @@ export const CONTENT_EN: ContentBundle = {
     ],
     areasHeading: 'Areas we serve',
     areasIntro:
-      'From our Port Shepstone base we travel three regular routes: down the coast to Port Edward and on to Port St Johns, up the coast to Park Rynie and inland to Ixopo and Umzimkulu, and along the N2 through Harding and Kokstad to Mthatha — plus Kokstad to Matatiele.',
+      'From our Port Shepstone base we travel three regular routes: down the coast to Port Edward and on to Port St Johns, up the coast to Park Rynie and inland to Ixopo and Umzimkulu, and along the N2 through Harding and Kokstad to Mthatha — plus Kokstad to Matatiele. We also cover the greater Durban area.',
     faqs: [
-      { q: 'Which areas do you cover?', a: 'We are based in Port Shepstone and cover the whole KZN South Coast from Park Rynie and Umzinto to Port Edward, inland to Harding, Ixopo, Umzimkulu, Kokstad and Matatiele, and into the Eastern Cape via Bizana, Flagstaff and Lusikisiki to Port St Johns, and along the N2 to Mthatha.' },
+      { q: 'Which areas do you cover?', a: 'We are based in Port Shepstone and cover the whole KZN South Coast from Park Rynie and Umzinto to Port Edward, inland to Harding, Ixopo, Umzimkulu, Kokstad and Matatiele, and into the Eastern Cape via Bizana, Flagstaff and Lusikisiki to Port St Johns, and along the N2 to Mthatha. We also cover the greater Durban area.' },
       { q: 'Do you work with homes or only businesses?', a: 'Both. We help homeowners, holiday-home owners, small businesses, farms, lodges, schools and clinics.' },
       { q: 'Can you come out the same day?', a: 'For most areas close to Port Shepstone we can offer same-day or next-day call-outs, depending on availability. Contact us to check.' },
       { q: 'How do I get a quote?', a: 'Call or WhatsApp us, or fill in the contact form with your area and what you need. We will reply with an upfront quote or arrange a site visit for larger jobs.' },
@@ -163,7 +163,7 @@ export const CONTENT_EN: ContentBundle = {
   areasIndex: {
     metaTitle: `Areas We Serve | IT Technicians South Coast, Kokstad & Mthatha | ${brand}`,
     metaDescription:
-      'IT, fibre, Wi-Fi and CCTV technicians serving Port Shepstone, Margate, Hibberdene, Ixopo, Kokstad, Matatiele, Bizana, Lusikisiki, Port St Johns, Mthatha and towns in between.',
+      'IT, fibre, Wi-Fi and CCTV technicians serving Port Shepstone, Margate, Hibberdene, Durban, Ixopo, Kokstad, Matatiele, Bizana, Lusikisiki, Port St Johns, Mthatha and towns in between.',
     h1: 'Areas We Serve: South Coast, Southern KZN & Eastern Cape',
     intro: [
       'We are based in Port Shepstone and travel regular routes along the coast, inland through southern KZN and into the Eastern Cape. Towns further out are visited on planned route days to keep call-out costs fair. Choose your area below to see the services most requested there.',

@@ -49,7 +49,7 @@ export const CONTENT_ZU: ContentBundle = {
         Friday: 'ULwesihlanu', Saturday: 'UMgqibelo', Sunday: 'ISonto',
       },
       followUs: 'Silandele',
-      serviceAreaNote: 'Sisebenzela iPort Shepstone neNingizimu Ugu lwe-KZN, ngaphakathi kuya eXopo, eKokstad naseMatatiele, naseMpumalanga Kapa kuya ePort St Johns naseMthatha.', // REVIEW
+      serviceAreaNote: 'Sisebenzela iPort Shepstone neNingizimu Ugu lwe-KZN kuze kube seTheku, ngaphakathi kuya eXopo, eKokstad naseMatatiele, naseMpumalanga Kapa kuya ePort St Johns naseMthatha.', // REVIEW
       rights: 'Wonke amalungelo agodliwe.',
       privacy: 'Inqubomgomo yobumfihlo',
       // REVIEW (native speaker): area link anchor text + base label
@@ -150,9 +150,9 @@ export const CONTENT_ZU: ContentBundle = {
     ],
     areasHeading: 'Izindawo esizisebenzelayo',
     areasIntro:
-      'Kusukela ePort Shepstone sihamba imizila emithathu njalo: ogwini kuya ePort Edward bese kuya ePort St Johns, enyakatho kuya ePark Rynie bese ngaphakathi kuya eXopo nase-Umzimkulu, nangomgwaqo i-N2 ngeHarding neKokstad kuya eMthatha — kanye neKokstad kuya eMatatiele.', // REVIEW
+      'Kusukela ePort Shepstone sihamba imizila emithathu njalo: ogwini kuya ePort Edward bese kuya ePort St Johns, enyakatho kuya ePark Rynie bese ngaphakathi kuya eXopo nase-Umzimkulu, nangomgwaqo i-N2 ngeHarding neKokstad kuya eMthatha — kanye neKokstad kuya eMatatiele. Siphinde sisebenzele iTheku lonke.', // REVIEW
     faqs: [
-      { q: 'Nisebenzela ziphi izindawo?', a: 'Sisekelwe ePort Shepstone futhi sisebenzela yonke iNingizimu Ugu lwe-KZN kusukela ePark Rynie nase-Umzinto kuya ePort Edward, ngaphakathi kuya eHarding, eXopo, e-Umzimkulu, eKokstad naseMatatiele, naseMpumalanga Kapa ngeBizana, iFlagstaff neLusikisiki kuya ePort St Johns, nangomgwaqo i-N2 kuya eMthatha.' },
+      { q: 'Nisebenzela ziphi izindawo?', a: 'Sisekelwe ePort Shepstone futhi sisebenzela yonke iNingizimu Ugu lwe-KZN kusukela ePark Rynie nase-Umzinto kuya ePort Edward, ngaphakathi kuya eHarding, eXopo, e-Umzimkulu, eKokstad naseMatatiele, naseMpumalanga Kapa ngeBizana, iFlagstaff neLusikisiki kuya ePort St Johns, nangomgwaqo i-N2 kuya eMthatha. Siphinde sisebenzele iTheku lonke.' },
       { q: 'Nisebenza namakhaya noma amabhizinisi kuphela?', a: 'Kokubili. Sisiza abanikazi bamakhaya, abanikazi bezindlu zamaholide, amabhizinisi amancane, amapulazi, amalogi, izikole nemitholampilo.' },
       { q: 'Ningafika ngalo lolo suku?', a: 'Ezindaweni eziningi eziseduze nePort Shepstone singafika ngalo lolo suku noma ngosuku olulandelayo. Xhumana nathi ukuze uhlole.' },
       { q: 'Ngiyithola kanjani ikhotheshini?', a: 'Sishayele noma usithumelele i-WhatsApp, noma ugcwalise ifomu nendawo yakho nalokho okudingayo.' },
@@ -172,7 +172,7 @@ export const CONTENT_ZU: ContentBundle = {
   areasIndex: {
     metaTitle: `Izindawo Esizisebenzelayo | Ochwepheshe be-IT KZN | ${brand}`,
     metaDescription:
-      'Ochwepheshe be-IT, fibre, Wi-Fi ne-CCTV ePort Shepstone, eMargate, eHibberdene, eXopo, eKokstad, eMatatiele, eBizana, eLusikisiki, ePort St Johns, eMthatha nasemadolobheni aphakathi.',
+      'Ochwepheshe be-IT, fibre, Wi-Fi ne-CCTV ePort Shepstone, eMargate, eHibberdene, eThekwini, eXopo, eKokstad, eMatatiele, eBizana, eLusikisiki, ePort St Johns, eMthatha nasemadolobheni aphakathi.',
     h1: 'Izindawo Esizisebenzelayo: iNingizimu Ugu, iKZN eseningizimu neMpumalanga Kapa', // REVIEW
     intro: [
       'Sisekelwe ePort Shepstone futhi sihamba imizila ejwayelekile ogwini, ngaphakathi eningizimu ye-KZN naseMpumalanga Kapa. Amadolobha akude avakashelwa ngezinsuku zomzila ezihleliwe ukuze izindleko zibe phansi. Khetha indawo yakho ngezansi.', // REVIEW

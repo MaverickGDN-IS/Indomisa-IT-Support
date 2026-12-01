@@ -264,6 +264,14 @@ export const AREAS_EN: Record<AreaSlug, AreaCopy> = {
     ],
   },
 
+  // ---- Metro-wide page ----------------------------------------------------
+  'durban': {
+    summary: 'Business networks, fibre, cabling, CCTV and IT support across greater Durban.',
+    intro: [
+      'We cover Durban as a whole — the eThekwini metro from Amanzimtoti and the South Durban basin to the CBD, Berea, Pinetown, Westville, Durban North and Umhlanga. Offices, shops, warehouses, schools and homes across the city rely on fibre and Wi-Fi that simply has to work.',
+      'We install and support business networks and structured cabling, fibre cutovers and router setup, Wi-Fi coverage for large buildings, CCTV with remote viewing and UPS backup for load-shedding. Durban jobs are booked in advance so we can plan the trip up the coast and confirm the call-out cost upfront.',
+    ],
+  },
   'ugu-district': {
     summary: 'Coverage across the Ugu District — coastal towns, inland communities and farms.',
     intro: [

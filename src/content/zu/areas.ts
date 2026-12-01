@@ -261,6 +261,14 @@ export const AREAS_ZU: Record<AreaSlug, AreaCopy> = {
     ],
   },
 
+  // REVIEW (native speaker): Durban metro page
+  'durban': {
+    summary: 'Amanethiwekhi amabhizinisi, i-fibre, izintambo, i-CCTV nosizo lwe-IT kulo lonke iTheku.',
+    intro: [
+      'Sisebenzela iTheku lonke — umasipala wase-eThekwini kusukela e-Amanzimtoti naseNingizimu yeTheku kuya maphakathi nedolobha, eBerea, ePinetown, eWestville, eDurban North nase-Umhlanga. Amahhovisi, izitolo, izinqolobane, izikole namakhaya kulo lonke idolobha kuthembele ku-fibre ne-Wi-Fi okumele kusebenze njalo.',
+      'Sifaka futhi sisekele amanethiwekhi amabhizinisi nezintambo, ukushintshela ku-fibre nokusetha i-router, i-Wi-Fi ezakhiweni ezinkulu, i-CCTV ebukwa ukude ne-UPS ngesikhathi sokucishwa kukagesi. Imisebenzi yaseTheku ibhukwa kusengaphambili ukuze sihlele uhambo futhi sikutshele imali yokuza kusenesikhathi.',
+    ],
+  },
   'ugu-district': {
     summary: 'Sisebenza kuso sonke isiFunda sase-Ugu — amadolobha asogwini, imiphakathi yangaphakathi namapulazi.',
     intro: [

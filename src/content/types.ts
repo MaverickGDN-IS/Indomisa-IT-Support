@@ -270,6 +270,8 @@ export type AreaSlug =
   | 'high-flats'
   | 'ixopo'
   | 'umzimkulu'
+  // Metro-wide page (not on a route)
+  | 'durban'
   | 'ugu-district';
 
 export interface ServiceMeta {
