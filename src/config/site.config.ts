@@ -165,14 +165,14 @@ export const SITE_CONFIG: SiteConfig = {
   },
 
   contact: {
-    phoneDisplay: '039 000 0000', // TODO
-    phoneE164: '+27390000000', // TODO
-    whatsapp: '27000000000', // TODO
+    phoneDisplay: '061 524 9848',
+    phoneE164: '+27615249848',
+    whatsapp: '27615249848', // same cellphone as phoneE164
     whatsappMessage: {
       en: 'Hi, I found you on your website and need help with: ',
       zu: 'Sawubona, nginitholile kuwebhusayithi yenu, ngidinga usizo nge: ',
     },
-    email: 'info@example.co.za', // TODO
+    email: 'indomisa.support@gmail.com',
     address: {
       street: '0 Example Street', // TODO
       suburb: 'Port Shepstone',
