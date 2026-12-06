@@ -7,6 +7,7 @@ import { SeoService } from '../core/seo.service';
 import { Breadcrumbs } from '../shared/breadcrumbs';
 import { CtaBand } from '../shared/cta-band';
 import { FaqList } from '../shared/faq-list';
+import { HelpGrid } from '../shared/help-grid';
 import { Icon } from '../shared/icon';
 import { ServiceGrid } from '../shared/service-grid';
 import { NotFoundPage } from './not-found.page';
@@ -14,7 +15,7 @@ import { NotFoundPage } from './not-found.page';
 @Component({
   selector: 'app-area-detail-page',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, Breadcrumbs, FaqList, ServiceGrid, CtaBand, Icon, NotFoundPage],
+  imports: [RouterLink, Breadcrumbs, FaqList, ServiceGrid, HelpGrid, CtaBand, Icon, NotFoundPage],
   template: `
     @if (area(); as a) {
       @let ui = c().ui; @let t = c().areaTemplates;
@@ -51,6 +52,13 @@ import { NotFoundPage } from './not-found.page';
       </section>
 
       <section class="section">
+        <div class="container">
+          <h2>{{ ui.common.problemsIn(a.name) }}</h2>
+          <app-help-grid [lang]="lang()" variant="chips" />
+        </div>
+      </section>
+
+      <section class="section section--alt">
         <div class="container container--narrow">
           <h2>{{ ui.common.faqHeading }}</h2>
           <app-faq-list [faqs]="faqs()" />
@@ -58,7 +66,7 @@ import { NotFoundPage } from './not-found.page';
       </section>
 
       @if (nearby().length) {
-        <section class="section section--alt">
+        <section class="section">
           <div class="container">
             <h2>{{ ui.common.nearbyAreas }}</h2>
             <ul class="chip-list">

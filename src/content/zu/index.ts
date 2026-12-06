@@ -1,6 +1,7 @@
 import { SITE_CONFIG } from '../../config/site.config';
 import { ContentBundle } from '../types';
 import { AREAS_ZU } from './areas';
+import { HELP_ZU } from './help';
 import { SERVICES_ZU } from './services';
 
 const brand = SITE_CONFIG.brand.name;
@@ -16,7 +17,7 @@ export const CONTENT_ZU: ContentBundle = {
   lang: 'zu',
 
   ui: {
-    nav: { home: 'Ikhaya', services: 'Izinsiza', areas: 'Izindawo', about: 'Ngathi', faq: 'Imibuzo', contact: 'Xhumana nathi' },
+    nav: { home: 'Ikhaya', services: 'Izinsiza', areas: 'Izindawo', help: 'Usizo', about: 'Ngathi', faq: 'Imibuzo', contact: 'Xhumana nathi' },
     cta: {
       call: 'Sishayele',
       callNumber: (phone) => `Shayela ${phone}`, // REVIEW
@@ -29,6 +30,14 @@ export const CONTENT_ZU: ContentBundle = {
       learnMore: 'Funda kabanzi',
     },
     common: {
+      // REVIEW (native speaker): help-page UI strings
+      helpHeading: 'Izinkinga ezivamile esizilungisayo',
+      helpIntro: 'I-WiFi ayisebenzi, i-inthanethi ihamba kancane, amakhamera awaxhumekile noma i-laptop ihamba kancane? Qala ngenkinga — ikhasi ngalinye linokuhlola okusheshayo ongakuzama, futhi singeza uma kungakalungi.',
+      quickChecks: 'Ukuhlola okusheshayo ongakuzama kuqala',
+      whenToCall: 'Shayela uchwepheshe uma',
+      howWeFix: 'Indlela esikulungisa ngayo',
+      problemsIn: (town) => `Izinkinga ezivamile esizilungisayo ${loc(town)}`,
+      allHelp: 'Zonke izinkinga ezivamile',
       skipToContent: 'Yeqela okuqukethwe',
       languageName: 'isiZulu',
       switchLanguage: 'English',
@@ -169,6 +178,17 @@ export const CONTENT_ZU: ContentBundle = {
     ],
   },
 
+  // REVIEW (native speaker)
+  helpIndex: {
+    metaTitle: `Usizo Lwe-WiFi, I-inthanethi Namakhompyutha | ePort Shepstone | ${brand}`,
+    metaDescription:
+      'I-WiFi ayisebenzi, i-inthanethi ihamba kancane, i-fibre icimile, i-CCTV ayixhumekile noma i-laptop ihamba kancane? Izixazululo ezisheshayo nochwepheshe bendawo ePort Shepstone naseNingizimu Ugu.',
+    h1: 'Usizo lwe-WiFi, i-inthanethi namakhompyutha — izinkinga ezivamile esizilungisayo',
+    intro: [
+      'Abantu abaningi abaseshi "izinsiza zenethiwekhi" — baseshi lokho okungalungile. Khetha inkinga yakho ngezansi ukuze uthole ukuhlola okusheshayo ongakwenza ngokwakho ngokuphepha.',
+      'Uma kusengasebenzi, sishayele noma usithumelele i-WhatsApp. Asizimele, sisebenza nabo bonke abahlinzeki be-inthanethi, futhi siyeza kusukela ePort Shepstone ogwini lonke nangaphakathi.',
+    ],
+  },
   areasIndex: {
     metaTitle: `Izindawo Esizisebenzelayo | Ochwepheshe be-IT KZN | ${brand}`,
     metaDescription:
@@ -276,5 +296,6 @@ export const CONTENT_ZU: ContentBundle = {
   },
 
   services: SERVICES_ZU,
+  help: HELP_ZU,
   areas: AREAS_ZU,
 };

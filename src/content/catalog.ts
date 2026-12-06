@@ -1,4 +1,4 @@
-import { AreaMeta, AreaSlug, ServiceMeta, ServiceSlug } from './types';
+import { AreaMeta, AreaSlug, HelpMeta, HelpSlug, ServiceMeta, ServiceSlug } from './types';
 
 /**
  * Services, in display order. To remove a service: delete it here, from the
@@ -85,3 +85,24 @@ export function areaMeta(slug: string): AreaMeta | undefined {
 
 export const SERVICE_SLUGS: ServiceSlug[] = SERVICES.map((s) => s.slug);
 export const AREA_SLUGS: AreaSlug[] = AREAS.map((a) => a.slug);
+
+/**
+ * Everyday problems people search for ("wifi not working port shepstone"). Each gets a help
+ * page at /help/{slug} that links to the services that fix it. Order = display order.
+ */
+export const HELP_TOPICS: HelpMeta[] = [
+  { slug: 'wifi-not-working', icon: 'router', services: ['router-wifi-installation', 'router-configuration', 'onsite-offline-support'] },
+  { slug: 'slow-internet', icon: 'clock', services: ['signal-investigations', 'router-wifi-installation', 'fibre-installation-cutovers'] },
+  { slug: 'weak-wifi-signal', icon: 'signal', services: ['router-wifi-installation', 'network-cabling', 'signal-investigations'] },
+  { slug: 'fibre-not-working', icon: 'fibre', services: ['fibre-installation-cutovers', 'router-configuration', 'onsite-offline-support'] },
+  { slug: 'internet-down-load-shedding', icon: 'battery', services: ['power-backup-ups', 'router-configuration', 'onsite-offline-support'] },
+  { slug: 'cctv-not-working', icon: 'camera', services: ['cctv-installation', 'router-configuration', 'power-backup-ups'] },
+  { slug: 'slow-laptop-computer', icon: 'laptop', services: ['computer-laptop-repairs', 'remote-it-support', 'email-backup-cloud'] },
+  { slug: 'poor-cellphone-signal', icon: 'antenna', services: ['lte-5g-antenna-installation', 'signal-investigations', 'vsat-satellite-internet'] },
+];
+
+export const HELP_SLUGS: HelpSlug[] = HELP_TOPICS.map((h) => h.slug);
+
+export function helpMeta(slug: string): HelpMeta | undefined {
+  return HELP_TOPICS.find((h) => h.slug === slug);
+}

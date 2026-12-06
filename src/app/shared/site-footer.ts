@@ -37,6 +37,7 @@ const FOOTER_AREAS: AreaSlug[] = ['port-shepstone', 'margate', 'ixopo', 'kokstad
               <li><a [routerLink]="s.href">{{ s.name }}</a></li>
             }
             <li><a [routerLink]="l('/services')">{{ ui().cta.allServices }} →</a></li>
+            <li><a [routerLink]="l('/help')">{{ ui().common.helpHeading }} →</a></li>
           </ul>
         </nav>
 

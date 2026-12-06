@@ -9,13 +9,14 @@ import { SeoService } from '../core/seo.service';
 import { AreaList } from '../shared/area-list';
 import { CtaBand } from '../shared/cta-band';
 import { FaqList } from '../shared/faq-list';
+import { HelpGrid } from '../shared/help-grid';
 import { Icon } from '../shared/icon';
 import { ServiceGrid } from '../shared/service-grid';
 
 @Component({
   selector: 'app-home-page',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, Icon, ServiceGrid, AreaList, FaqList, CtaBand],
+  imports: [RouterLink, Icon, ServiceGrid, HelpGrid, AreaList, FaqList, CtaBand],
   template: `
     @let h = c().home; @let ui = c().ui;
     <section class="hero dark">
@@ -83,6 +84,20 @@ import { ServiceGrid } from '../shared/service-grid';
           <a class="btn" [routerLink]="l('/services')"><app-icon name="arrow" [size]="16" />{{ h.allServicesCount(serviceCount) }}</a>
         </header>
         <app-service-grid [lang]="lang()" [only]="featured" [fourUp]="true" />
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <header class="section__head section__head--split">
+          <div>
+            <p class="kicker">{{ ui.nav.help }}</p>
+            <h2>{{ ui.common.helpHeading }}</h2>
+            <p>{{ ui.common.helpIntro }}</p>
+          </div>
+          <a class="btn" [routerLink]="l('/help')"><app-icon name="arrow" [size]="16" />{{ ui.common.allHelp }}</a>
+        </header>
+        <app-help-grid [lang]="lang()" />
       </div>
     </section>
 

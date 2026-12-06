@@ -73,7 +73,7 @@ export interface AreaCopy {
 }
 
 export interface UiCopy {
-  nav: { home: string; services: string; areas: string; about: string; faq: string; contact: string };
+  nav: { home: string; services: string; areas: string; help: string; about: string; faq: string; contact: string };
   cta: {
     call: string;
     /** Button label that includes the number, e.g. "Call 039 000 0000". */
@@ -87,6 +87,14 @@ export interface UiCopy {
     learnMore: string;
   };
   common: {
+    /** Help-topic UI: section heading, page sub-headings, town-specific heading. */
+    helpHeading: string;
+    helpIntro: string;
+    quickChecks: string;
+    whenToCall: string;
+    howWeFix: string;
+    problemsIn: (town: string) => string;
+    allHelp: string;
     skipToContent: string;
     languageName: string;
     switchLanguage: string;
@@ -190,6 +198,30 @@ export interface AboutCopy extends PageCopy {
   sections: { heading: string; body: string[] }[];
 }
 
+/**
+ * Everyday-problem help page ("WiFi not working", "slow laptop"…). Written the way people
+ * search, with quick self-help checks first and a clear "we can fix it" call to action.
+ */
+export interface HelpCopy {
+  /** Card / link title in plain language, e.g. "WiFi not working". */
+  name: string;
+  /** One-line card summary. */
+  summary: string;
+  metaTitle: string;
+  metaDescription: string;
+  h1: string;
+  intro: string[];
+  /** Safe things the visitor can try themselves first. */
+  checks: Feature[];
+  /** Signs it needs a technician. */
+  whenToCall: string[];
+  /** How we fix it on a call-out. */
+  howWeFix: string[];
+  faqs: Faq[];
+  /** Pre-filled WhatsApp message describing the problem. */
+  whatsapp: string;
+}
+
 export interface AreaPageTemplates {
   metaTitle: (town: string) => string;
   metaDescription: (town: string, province: Province) => string;
@@ -208,6 +240,8 @@ export interface ContentBundle {
   faq: PageCopy & { groups: { heading: string; faqs: Faq[] }[] };
   privacy: PageCopy & { sections: { heading: string; body: string[] }[] };
   areaTemplates: AreaPageTemplates;
+  helpIndex: PageCopy;
+  help: Record<HelpSlug, HelpCopy>;
   services: Record<ServiceSlug, ServiceCopy>;
   areas: Record<AreaSlug, AreaCopy>;
 }
@@ -299,4 +333,21 @@ export interface AreaMeta {
   province: Province;
   popularServices: ServiceSlug[];
   nearby: AreaSlug[];
+}
+
+export type HelpSlug =
+  | 'wifi-not-working'
+  | 'slow-internet'
+  | 'weak-wifi-signal'
+  | 'fibre-not-working'
+  | 'internet-down-load-shedding'
+  | 'cctv-not-working'
+  | 'slow-laptop-computer'
+  | 'poor-cellphone-signal';
+
+export interface HelpMeta {
+  slug: HelpSlug;
+  icon: IconName;
+  /** Services that fix this problem (linked from the help page). */
+  services: ServiceSlug[];
 }

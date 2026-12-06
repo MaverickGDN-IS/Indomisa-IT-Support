@@ -35,7 +35,8 @@ After launch: verify the domain in Google Search Console and submit `https://ind
 | --- | --- |
 | **Branding, logo, colours, contact details, hours, socials, form endpoint, analytics** | `src/config/site.config.ts` |
 | Logo and image files | `public/brand/`: `logo.svg` (light backgrounds), `logo-on-dark.svg` (footer), `favicon.svg`/`.ico`/`-16`/`-32`, `icon-192`/`-512`/`icon.svg` (manifest), `apple-touch-icon.png`, `og-image.png` (link previews). `public/favicon.ico` is a copy of the brand favicon. |
-| Services and areas (slugs, icons, related links, distances) | `src/content/catalog.ts` |
+| Services, areas and help topics (slugs, icons, related links, distances) | `src/content/catalog.ts` |
+| Everyday-problem help pages (written the way people search) | `src/content/en/help.ts`, `src/content/zu/help.ts` |
 | English copy | `src/content/en/` (`services.ts`, `areas.ts`, `index.ts` for pages and UI) |
 | isiZulu copy | `src/content/zu/` (same structure) |
 | Global styles (3a navy + orange system: palette, shadows, components) | `src/styles.scss` |
@@ -49,9 +50,9 @@ TypeScript makes sure both languages have copy for every service and area. If yo
 2. Change `theme` colours and fonts in `site.config.ts`. They become CSS variables, so there's nothing else to edit.
 3. Update `name` and `theme_color` in `public/site.webmanifest`.
 
-## Pages generated (119)
+## Pages generated (137)
 
-For each language (`/` for English, `/zu/` for isiZulu): Home, Services, 14 service pages, Areas, 38 area pages (36 route towns, Durban metro and the Ugu District page), About, Contact, FAQ and Privacy. There is also one 404 page.
+For each language (`/` for English, `/zu/` for isiZulu): Home, Services, 14 service pages, Areas, 38 area pages (36 route towns, Durban metro and the Ugu District page), Help, 8 help pages for everyday problems ("WiFi not working", "slow internet"…), About, Contact, FAQ and Privacy. There is also one 404 page.
 
 ## SEO built in
 

@@ -4,8 +4,8 @@ export const SERVICES_EN: Record<ServiceSlug, ServiceCopy> = {
   'fibre-installation-cutovers': {
     name: 'Fibre Installation & Cutovers',
     summary: 'Moving to fibre or switching ISP? We handle the cutover, router setup and Wi-Fi so you are back online fast.',
-    metaTitle: 'Fibre Cutovers & Installation Port Shepstone | KZN South Coast',
-    metaDescription: 'Fibre cutover and installation technicians in Port Shepstone and the South Coast. ONT-to-router setup, ISP migrations, in-house cabling and Wi-Fi. Book today.',
+    metaTitle: 'Fibre Installation & Fibre Router Setup | Port Shepstone',
+    metaDescription: 'Getting fibre or switching provider? We set up your fibre router and WiFi, move the router where you need it and get you online fast. Port Shepstone & South Coast.',
     h1: 'Fibre Installation & Cutovers in Port Shepstone and the South Coast',
     intro: [
       'Your fibre line is live at the wall — but the job is only done when every room, device and camera is working on it. We take care of everything between the fibre box (ONT) and your devices: the cutover from ADSL, LTE or another ISP, router installation and configuration, internal network cabling and whole-home Wi-Fi.',
@@ -36,7 +36,7 @@ export const SERVICES_EN: Record<ServiceSlug, ServiceCopy> = {
   'signal-investigations': {
     name: 'Signal Investigations',
     summary: 'Dropping Wi-Fi, weak LTE or unstable satellite? We find the real cause and fix it — not just guess.',
-    metaTitle: 'Wi-Fi & Signal Investigations Port Shepstone | Fix Weak Signal',
+    metaTitle: 'WiFi Keeps Dropping? WiFi & Signal Problems Fixed | Port Shepstone',
     metaDescription: 'Weak Wi-Fi, dropping LTE or poor VSAT signal on the South Coast? Our technicians survey, diagnose and fix signal problems at homes and businesses. Book now.',
     h1: 'Wi-Fi, LTE and Satellite Signal Investigations',
     intro: [
@@ -67,7 +67,7 @@ export const SERVICES_EN: Record<ServiceSlug, ServiceCopy> = {
   'network-cabling': {
     name: 'Network & VSAT Cabling',
     summary: 'Neat, tested Cat6 network cabling, data points and satellite (VSAT) cabling for homes, offices and farms.',
-    metaTitle: 'Network Cabling Port Shepstone | Cat6, Data Points & VSAT Cable',
+    metaTitle: 'Network Cabling & Data Points | Port Shepstone & South Coast',
     metaDescription: 'Professional network cabling on the KZN South Coast: Cat6 data points, patch panels, outdoor runs and VSAT coax cabling. Tested and labelled. Get a free quote.',
     h1: 'Network Cabling and VSAT Cabling',
     intro: [
@@ -98,7 +98,7 @@ export const SERVICES_EN: Record<ServiceSlug, ServiceCopy> = {
   'vsat-satellite-internet': {
     name: 'VSAT & Satellite Internet Installation',
     summary: 'Reliable internet where fibre and LTE cannot reach — dish installation, alignment, cabling and Wi-Fi.',
-    metaTitle: 'VSAT & Satellite Internet Installation | Port Shepstone & Rural KZN',
+    metaTitle: 'Satellite Internet Installation | Farms & Rural KZN | Port Shepstone',
     metaDescription: 'VSAT and satellite internet installation for farms, lodges and rural homes around Port Shepstone, Harding and the Ugu district. Dish alignment and Wi-Fi. Enquire now.',
     h1: 'VSAT and Satellite Internet Installation for Rural KZN',
     intro: [
@@ -129,8 +129,8 @@ export const SERVICES_EN: Record<ServiceSlug, ServiceCopy> = {
   'router-wifi-installation': {
     name: 'Router, Wi-Fi & Extender Installation',
     summary: 'Routers, mesh Wi-Fi, access points and Wi-Fi extenders installed for full coverage — house, garden and office.',
-    metaTitle: 'Router & Wi-Fi Extender Installation Port Shepstone | Mesh Wi-Fi',
-    metaDescription: 'Router, mesh Wi-Fi, access point and Wi-Fi extender installation on the KZN South Coast. Strong Wi-Fi in every room and outside. Call or WhatsApp to book.',
+    metaTitle: 'WiFi Installation, Boosters & Extenders | Port Shepstone',
+    metaDescription: 'WiFi not reaching every room? WiFi installation, routers, WiFi boosters, extenders and mesh WiFi in Port Shepstone and the South Coast. Call or WhatsApp to book.',
     h1: 'Router, Mesh Wi-Fi and Wi-Fi Extender Installation',
     intro: [
       'Most homes and small offices are served by a single ISP router in a corner — and the signal fades long before it reaches the bedrooms, the patio or the back office. We design and install Wi-Fi that actually covers your space.',
@@ -160,7 +160,7 @@ export const SERVICES_EN: Record<ServiceSlug, ServiceCopy> = {
   'router-configuration': {
     name: 'Router Configuration & Network Security',
     summary: 'Secure router setup, Wi-Fi passwords, port forwarding, parental controls, VLANs and remote camera access.',
-    metaTitle: 'Router Configuration Port Shepstone | Wi-Fi Setup & Port Forwarding',
+    metaTitle: 'Router Setup & WiFi Password Help | Port Shepstone',
     metaDescription: 'Router configuration on the South Coast: secure Wi-Fi, ISP settings, port forwarding for CCTV, parental controls, guest Wi-Fi and VLANs. On-site or remote.',
     h1: 'Router Configuration and Network Security',
     intro: [
@@ -191,7 +191,7 @@ export const SERVICES_EN: Record<ServiceSlug, ServiceCopy> = {
   'cctv-installation': {
     name: 'CCTV Camera Installation',
     summary: 'IP and HD CCTV cameras, NVRs and remote viewing on your phone — installed, configured and supported locally.',
-    metaTitle: 'CCTV Installation Port Shepstone | Security Cameras South Coast',
+    metaTitle: 'CCTV Installers Port Shepstone | Security Cameras South Coast',
     metaDescription: 'CCTV camera installation in Port Shepstone, Margate and surrounds. IP cameras, NVRs, night vision and remote phone viewing. Homes, farms and businesses. Free quote.',
     h1: 'CCTV Camera Installation in Port Shepstone and the South Coast',
     intro: [
@@ -223,7 +223,7 @@ export const SERVICES_EN: Record<ServiceSlug, ServiceCopy> = {
   'onsite-offline-support': {
     name: 'On-site & Offline IT Support',
     summary: 'Internet down? Device not working? A technician comes to you — at home, the office or the farm.',
-    metaTitle: 'On-site IT Support Port Shepstone | IT Technician Call-outs',
+    metaTitle: 'Computer & IT Help at Your Home or Office | Port Shepstone',
     metaDescription: 'Internet down or IT problem you can\'t fix remotely? Our technicians come to you across Port Shepstone and the South Coast. Fast call-outs. Call or WhatsApp now.',
     h1: 'On-site and Offline IT Support',
     intro: [
@@ -254,7 +254,7 @@ export const SERVICES_EN: Record<ServiceSlug, ServiceCopy> = {
   'lte-5g-antenna-installation': {
     name: 'LTE / 5G Router & Antenna Installation',
     summary: 'External LTE/5G antennas and router setup for faster, steadier mobile internet where fibre is not available.',
-    metaTitle: 'LTE & 5G Antenna Installation South Coast KZN | Boost Signal',
+    metaTitle: 'Weak LTE Signal? LTE & 5G Antenna Installation | South Coast KZN',
     metaDescription: 'Boost weak LTE and 5G internet with external antenna installation and router setup in Port Shepstone, Hibberdene, Port Edward and rural Ugu. Book a signal test.',
     h1: 'LTE / 5G Router and External Antenna Installation',
     intro: [
@@ -283,7 +283,7 @@ export const SERVICES_EN: Record<ServiceSlug, ServiceCopy> = {
   'power-backup-ups': {
     name: 'Load-shedding & UPS Backup for Networks',
     summary: 'Keep Wi-Fi, fibre, cameras and alarms running through power cuts with correctly sized UPS solutions.',
-    metaTitle: 'Router UPS & Load-shedding Backup Port Shepstone | Stay Online',
+    metaTitle: 'WiFi During Load-shedding | Router UPS & Backup | Port Shepstone',
     metaDescription: 'Stay online during load-shedding. UPS and DC backup for routers, fibre ONTs, CCTV and network equipment on the KZN South Coast. Sized and installed properly.',
     h1: 'Load-shedding and UPS Backup for Wi-Fi, Fibre and CCTV',
     intro: [
@@ -312,7 +312,7 @@ export const SERVICES_EN: Record<ServiceSlug, ServiceCopy> = {
   'computer-laptop-repairs': {
     name: 'Computer & Laptop Repairs',
     summary: 'Slow PCs, viruses, broken screens, upgrades and data recovery for desktops and laptops.',
-    metaTitle: 'Computer & Laptop Repairs Port Shepstone | PC Technician',
+    metaTitle: 'Laptop & Computer Repairs Port Shepstone | South Coast',
     metaDescription: 'Computer and laptop repairs in Port Shepstone and the South Coast: virus removal, SSD and RAM upgrades, Windows reinstalls, screen and battery replacement.',
     h1: 'Computer and Laptop Repairs',
     intro: [
@@ -337,7 +337,7 @@ export const SERVICES_EN: Record<ServiceSlug, ServiceCopy> = {
   'remote-it-support': {
     name: 'Remote IT Support',
     summary: 'Fast help over a secure remote connection — software issues, email, settings and troubleshooting.',
-    metaTitle: 'Remote IT Support South Africa | KZN South Coast IT Help',
+    metaTitle: 'Remote Computer Help | Quick IT Support Online | South Coast KZN',
     metaDescription: 'Quick, secure remote IT support from our South Coast technicians. Email, software, printers, router settings and troubleshooting without waiting for a call-out.',
     h1: 'Remote IT Support',
     intro: [
@@ -361,7 +361,7 @@ export const SERVICES_EN: Record<ServiceSlug, ServiceCopy> = {
   'business-it-support': {
     name: 'Small Business IT Support',
     summary: 'Networks, Wi-Fi, CCTV, email, backups and devices for South Coast offices, shops and practices.',
-    metaTitle: 'Business IT Support Port Shepstone | Small Business IT Services',
+    metaTitle: 'IT Support for Small Businesses | Port Shepstone & Margate',
     metaDescription: 'IT support for small businesses in Port Shepstone, Shelly Beach and Margate: networks, Wi-Fi, email, backups, CCTV and on-site support. Ask about support plans.',
     h1: 'IT Support for Small Businesses on the South Coast',
     intro: [
@@ -386,7 +386,7 @@ export const SERVICES_EN: Record<ServiceSlug, ServiceCopy> = {
   'email-backup-cloud': {
     name: 'Email, Backup & Cloud Setup',
     summary: 'Professional email on your domain, Microsoft 365 / Google Workspace, and automatic backups.',
-    metaTitle: 'Business Email & Backup Setup | Microsoft 365 South Coast KZN',
+    metaTitle: 'Business Email Setup & Backups | Port Shepstone & South Coast',
     metaDescription: 'Business email on your own domain, Microsoft 365 and Google Workspace setup, migrations and automatic backups for South Coast homes and businesses.',
     h1: 'Email, Backup and Cloud Setup',
     intro: [

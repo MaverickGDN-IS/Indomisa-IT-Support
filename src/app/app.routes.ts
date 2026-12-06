@@ -2,6 +2,8 @@ import { Routes } from '@angular/router';
 import { Lang } from '../content';
 import { AreaDetailPage } from './pages/area-detail.page';
 import { AreasPage } from './pages/areas.page';
+import { HelpDetailPage } from './pages/help-detail.page';
+import { HelpPage } from './pages/help.page';
 import { HomePage } from './pages/home.page';
 import { NotFoundPage } from './pages/not-found.page';
 import { ServiceDetailPage } from './pages/service-detail.page';
@@ -20,6 +22,8 @@ function pages(lang: Lang): Routes {
     { path: 'services/:slug', component: ServiceDetailPage, data: { lang } },
     { path: 'areas', component: AreasPage, data: { lang } },
     { path: 'areas/:slug', component: AreaDetailPage, data: { lang } },
+    { path: 'help', component: HelpPage, data: { lang } },
+    { path: 'help/:slug', component: HelpDetailPage, data: { lang } },
     { path: 'about', component: AboutPage, data: { lang } },
     { path: 'contact', component: ContactPage, data: { lang } },
     { path: 'faq', component: FaqPage, data: { lang } },

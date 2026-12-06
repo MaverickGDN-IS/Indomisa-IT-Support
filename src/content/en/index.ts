@@ -1,6 +1,7 @@
 import { SITE_CONFIG } from '../../config/site.config';
 import { ContentBundle } from '../types';
 import { AREAS_EN } from './areas';
+import { HELP_EN } from './help';
 import { SERVICES_EN } from './services';
 
 const brand = SITE_CONFIG.brand.name;
@@ -9,7 +10,7 @@ export const CONTENT_EN: ContentBundle = {
   lang: 'en',
 
   ui: {
-    nav: { home: 'Home', services: 'Services', areas: 'Areas', about: 'About', faq: 'FAQ', contact: 'Contact' },
+    nav: { home: 'Home', services: 'Services', areas: 'Areas', help: 'Help', about: 'About', faq: 'FAQ', contact: 'Contact' },
     cta: {
       call: 'Call us',
       callNumber: (phone) => `Call ${phone}`,
@@ -22,6 +23,13 @@ export const CONTENT_EN: ContentBundle = {
       learnMore: 'Learn more',
     },
     common: {
+      helpHeading: 'Common problems we fix',
+      helpIntro: 'WiFi not working, slow internet, cameras offline or a slow laptop? Start with the problem — each page has quick checks you can try, and we can come out if it still is not sorted.',
+      quickChecks: 'Quick checks you can try first',
+      whenToCall: 'Call a technician if',
+      howWeFix: 'How we fix it',
+      problemsIn: (town) => `Common problems we fix in ${town}`,
+      allHelp: 'All common problems',
       skipToContent: 'Skip to content',
       languageName: 'English',
       switchLanguage: 'isiZulu',
@@ -93,9 +101,9 @@ export const CONTENT_EN: ContentBundle = {
   },
 
   home: {
-    metaTitle: `IT Technician Port Shepstone | Fibre, Wi-Fi & CCTV | ${brand}`,
+    metaTitle: `IT Technician Port Shepstone | WiFi, Computer & CCTV Help | ${brand}`,
     metaDescription:
-      'Local IT technicians in Port Shepstone & the KZN South Coast. Fibre cutovers, Wi-Fi & router setup, VSAT, network cabling, CCTV and on-site IT support. Call or WhatsApp.',
+      'WiFi not working, slow internet, fibre or CCTV problems, or a laptop that needs fixing? Local IT technicians in Port Shepstone and the South Coast. Call or WhatsApp.',
     eyebrow: 'Port Shepstone · KZN South Coast · Ugu District',
     h1: 'IT Technicians in Port Shepstone for Fibre, Wi-Fi, CCTV & Network Support',
     lead:
@@ -151,15 +159,25 @@ export const CONTENT_EN: ContentBundle = {
   },
 
   servicesIndex: {
-    metaTitle: `IT & Technician Services | Port Shepstone & South Coast | ${brand}`,
+    metaTitle: `WiFi, Fibre, CCTV & Computer Services | Port Shepstone | ${brand}`,
     metaDescription:
-      'Fibre cutovers, signal investigations, network & VSAT cabling, router and Wi-Fi installation, CCTV, UPS backup, computer repairs and IT support on the KZN South Coast.',
+      'WiFi installation, fibre router setup, CCTV installers, network cabling, LTE antennas, UPS for load-shedding, laptop repairs and IT support on the KZN South Coast.',
     h1: 'IT and Technician Services',
     intro: [
       'From the moment the internet reaches your property to the last device in the furthest room, we install, configure and support it. Browse our services below or contact us if you are not sure what you need — we will help you work it out.',
     ],
   },
 
+  helpIndex: {
+    metaTitle: `WiFi, Internet & Computer Help | Port Shepstone & South Coast | ${brand}`,
+    metaDescription:
+      'WiFi not working, slow internet, fibre down, CCTV offline or a slow laptop? Quick fixes to try, plus local technicians in Port Shepstone and the South Coast.',
+    h1: 'WiFi, internet and computer help — common problems we fix',
+    intro: [
+      'Most people do not search for "network services" — they search for what is wrong. Pick your problem below for quick checks you can safely try yourself.',
+      'If it is still not working, call or WhatsApp us. We are independent, work with every internet provider, and come out from Port Shepstone across the South Coast and inland.',
+    ],
+  },
   areasIndex: {
     metaTitle: `Areas We Serve | IT Technicians South Coast, Kokstad & Mthatha | ${brand}`,
     metaDescription:
@@ -211,7 +229,7 @@ export const CONTENT_EN: ContentBundle = {
   },
 
   faq: {
-    metaTitle: `FAQ | IT, Fibre, Wi-Fi & CCTV Questions | ${brand}`,
+    metaTitle: `FAQ | WiFi, Fibre, CCTV & Computer Questions | ${brand}`,
     metaDescription:
       'Answers to common questions about fibre cutovers, Wi-Fi, VSAT, CCTV, call-out fees and IT support on the KZN South Coast.',
     h1: 'Frequently Asked Questions',
@@ -262,9 +280,9 @@ export const CONTENT_EN: ContentBundle = {
   },
 
   areaTemplates: {
-    metaTitle: (town) => `IT Technician ${town} | Fibre, Wi-Fi & CCTV | ${brand}`,
+    metaTitle: (town) => `IT Technician ${town} | WiFi, Computer & CCTV Help | ${brand}`,
     metaDescription: (town, province) =>
-      `IT and network technicians in ${town}, ${province === 'Eastern Cape' ? 'Eastern Cape' : 'KZN'}. Fibre cutovers, Wi-Fi and router setup, VSAT, cabling, CCTV and on-site IT support. Call or WhatsApp for a quote.`,
+      `WiFi not working or slow internet in ${town}? Local IT technicians for WiFi and router setup, fibre, CCTV, LTE antennas and computer repairs in ${town}, ${province === 'Eastern Cape' ? 'Eastern Cape' : 'KZN'}. Call or WhatsApp.`,
     h1: (town) => `IT Technician and Network Services in ${town}`,
     faqs: (town, km) => [
       {
@@ -287,5 +305,6 @@ export const CONTENT_EN: ContentBundle = {
   },
 
   services: SERVICES_EN,
+  help: HELP_EN,
   areas: AREAS_EN,
 };

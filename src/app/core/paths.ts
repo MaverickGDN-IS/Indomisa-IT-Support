@@ -42,6 +42,11 @@ export function telLink(): string {
   return `tel:${SITE_CONFIG.contact.phoneE164}`;
 }
 
+/** WhatsApp link with an exact pre-filled message (no default greeting added). */
+export function whatsappText(text: string): string {
+  return `https://wa.me/${SITE_CONFIG.contact.whatsapp}?text=${encodeURIComponent(text)}`;
+}
+
 export function whatsappLink(lang: Lang, extra = ''): string {
   const text = SITE_CONFIG.contact.whatsappMessage[lang] + extra;
   return `https://wa.me/${SITE_CONFIG.contact.whatsapp}?text=${encodeURIComponent(text)}`;

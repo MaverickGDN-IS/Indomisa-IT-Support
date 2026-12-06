@@ -78,6 +78,7 @@ export class SiteHeader {
     return [
       { path: '/services', label: n.services },
       { path: '/areas', label: n.areas },
+      { path: '/help', label: n.help },
       { path: '/about', label: n.about },
       { path: '/faq', label: n.faq },
       { path: '/contact', label: n.contact },
