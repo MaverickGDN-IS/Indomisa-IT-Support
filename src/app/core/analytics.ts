@@ -1,10 +1,11 @@
 /**
- * GA4 event helper. A no-op until gtag is loaded (i.e. when analytics.ga4Id is empty,
- * during prerender, or before the script has loaded), so it is always safe to call.
+ * Analytics events go to the Google Tag Manager dataLayer (GTM-N5L38MRD, loaded in index.html).
+ * In GTM, create a "Custom Event" trigger for each event name (click_call, click_whatsapp,
+ * finder_submit) and fire your GA4 event tag on it. Safe to call anywhere: a no-op during prerender.
  */
 export function track(event: string, params: Record<string, string | number> = {}): void {
-  const g = (globalThis as { gtag?: (...a: unknown[]) => void }).gtag;
-  if (typeof g === 'function') g('event', event, params);
+  const w = globalThis as { dataLayer?: unknown[] };
+  if (Array.isArray(w.dataLayer)) w.dataLayer.push({ event, ...params });
 }
 
 /** Delegated listener: every tel: and WhatsApp link on the site is tracked, wherever it lives. */

@@ -211,7 +211,7 @@ export const SITE_CONFIG: SiteConfig = {
   },
 
   analytics: {
-    ga4Id: '',
+    ga4Id: '', // leave empty: Google Tag Manager (GTM-N5L38MRD in src/index.html) loads GA4 instead
     googleSiteVerification: '',
     bingSiteVerification: '',
   },
