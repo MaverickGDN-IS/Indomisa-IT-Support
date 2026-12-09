@@ -1,5 +1,5 @@
 /**
- * Analytics events go to the Google Tag Manager dataLayer (GTM-N5L38MRD, loaded in index.html).
+ * Analytics events go to the Google Tag Manager dataLayer (GTM-K38WC43W, loaded in index.html).
  * In GTM, create a "Custom Event" trigger for each event name (click_call, click_whatsapp,
  * finder_submit) and fire your GA4 event tag on it. Safe to call anywhere: a no-op during prerender.
  */
