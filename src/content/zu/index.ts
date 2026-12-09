@@ -260,13 +260,23 @@ export const CONTENT_ZU: ContentBundle = {
     metaTitle: `Inqubomgomo Yobumfihlo | ${brand}`,
     metaDescription: `Indlela i-${brand} eqoqa, esebenzisa futhi evikela ngayo imininingwane yakho ngokomthetho we-POPIA.`,
     h1: 'Inqubomgomo Yobumfihlo',
-    intro: [`Le nqubomgomo ichaza ukuthi i-${brand} iqoqa futhi isebenzisa kanjani imininingwane yomuntu siqu, ngokoMthetho Wokuvikelwa Kolwazi Lomuntu Siqu (POPIA).`],
+    intro: [`Le nqubomgomo ichaza ukuthi i-${brand} iqoqa futhi isebenzisa kanjani imininingwane yomuntu siqu, ngokoMthetho Wokuvikelwa Kolwazi Lomuntu Siqu (POPIA).`, 'Kubuyekezwe okokugcina: 9 Disemba 2026.'],
     sections: [
       { heading: 'Esikuqoqayo', body: ['Uma uxhumana nathi siqoqa imininingwane osinika yona — njengegama lakho, inombolo yocingo, i-imeyili, indawo nencazelo yalokho okudingayo.'] },
       { heading: 'Indlela esiyisebenzisa ngayo', body: ['Sisebenzisa imininingwane yakho kuphela ukuphendula umbuzo wakho, ukunikeza amakhotheshini nezinsiza, nokuthumela ama-invoyisi. Asiyidayisi imininingwane yakho.'] },
-      { heading: 'Ukwabelana', body: ['Sabelana ngemininingwane kuphela nabahlinzeki besevisi esibasebenzisayo ukuqhuba ibhizinisi lethu, futhi kuphela uma kudingeka.'] },
+      { heading: 'Ukwabelana', body: ['Sabelana ngemininingwane kuphela nabahlinzeki besevisi esibasebenzisayo ukuqhuba ibhizinisi lethu (isibonelo, umhlinzeki we-imeyili noma wefomu, kanye neGoogle yokuhlaziywa kwewebhusayithi — bheka ngezansi), futhi kuphela uma kudingeka.'] },
       { heading: 'Amalungelo akho', body: ['Ungacela ukubona, ukulungisa noma ukususa imininingwane esinayo ngawe ngokuxhumana nathi.'] },
-      { heading: 'Ukuhlaziywa kwewebhusayithi', body: ['Uma kuvuliwe, sisebenzisa ukuhlaziya okuhlonipha ubumfihlo ukuqonda ukuthi izivakashi zisebenzisa kanjani isayithi.'] },
+      // REVIEW (native speaker): analytics section
+      {
+        heading: 'Ukuhlaziywa kwewebhusayithi nama-cookie',
+        body: [
+          'Sisebenzisa i-Google Analytics, elayishwa nge-Google Tag Manager, ukuze siqonde ukuthi abantu bayithola kanjani futhi bayisebenzisa kanjani le webhusayithi ukuze siyithuthukise. Zombili ziyizinsiza ezinikezwa yiGoogle.',
+          'I-Google Analytics iqoqa imininingwane efana namakhasi owavakashelayo, ukuthi ufike kanjani esayithini (isibonelo, ngokusesha ku-Google), uhlobo lwedivayisi yakho, isiphequluli nendawo ocishe ukuyo (idolobha noma isifunda), nokuthi uhlala isikhathi esingakanani. Siphinde sirekhode uma othile ecindezela izinkinobho zethu zocingo noma ze-WhatsApp noma esebenzisa ukusesha okuthi "Thola uchwepheshe", kuhlanganise insiza nendawo ekhethiwe — kodwa hhayi lokho osibhalela kona.',
+          'Le mininingwane isetshenziswa iyinqwaba (isibonelo, "bangaki abantu abavakashele ikhasi losizo lwe-WiFi kule nyanga"). Asiyisebenzisi ukukuhlonza, futhi asilithumeli igama lakho, inombolo yocingo noma imilayezo ku-Google Analytics. I-Google Analytics ayigcini amakheli e-IP aphelele.',
+          'I-Google Analytics isebenzisa ama-cookie — amafayela amancane agcinwa esipheqululini sakho (afana no-_ga no-_ga_*) — ukuze ibone ukuvakasha okuphindayo. IGoogle ingase icubungule le datha kumaseva angaphandle kweNingizimu Afrika, ngaphansi kwemigomo yayo yobumfihlo (policies.google.com/privacy).',
+          'Ungavimba noma ususe ama-cookie ezilungiselelweni zesiphequluli sakho, uphequlule ngewindi elingasese, noma ufake i-add-on yeGoogle yokuphuma (tools.google.com/dlpage/gaoptout). Iwebhusayithi isebenza kahle ngaphandle kwama-cookie okuhlaziya.',
+        ],
+      },
     ],
   },
 

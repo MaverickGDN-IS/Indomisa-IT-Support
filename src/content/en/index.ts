@@ -269,13 +269,23 @@ export const CONTENT_EN: ContentBundle = {
     intro: [
       // TODO: Have this reviewed for your business. This is a plain-language starting point, not legal advice.
       `This policy explains how ${brand} collects and uses personal information, in line with the Protection of Personal Information Act (POPIA).`,
+      'Last updated: 9 December 2026.',
     ],
     sections: [
       { heading: 'What we collect', body: ['When you contact us we collect the details you give us — such as your name, phone number, email address, area and a description of what you need.'] },
       { heading: 'How we use it', body: ['We use your information only to respond to your enquiry, provide quotes and services, and send invoices. We do not sell your information or use it for unrelated marketing without your consent.'] },
-      { heading: 'Sharing', body: ['We only share information with service providers we use to run our business (for example, our email or form provider), and only as needed.'] },
+      { heading: 'Sharing', body: ['We only share information with service providers we use to run our business (for example, our email or form provider, and Google for website analytics — see below), and only as needed.'] },
       { heading: 'Your rights', body: ['You may ask to see, correct or delete the personal information we hold about you by contacting us using the details on this website.'] },
-      { heading: 'Website analytics', body: ['If enabled, we use privacy-friendly analytics to understand how visitors use the site. This does not identify you personally.'] },
+      {
+        heading: 'Website analytics and cookies',
+        body: [
+          'We use Google Analytics, loaded through Google Tag Manager, to understand how people find and use this website so we can improve it. Both are services provided by Google.',
+          'Google Analytics collects information such as the pages you visit, how you arrived at the site (for example, a Google search), your device type, browser and approximate location (city or region), and how long you stay. We also record when someone taps our phone or WhatsApp buttons or uses the "Find a technician" search, including the service and area chosen — but not what you write to us.',
+          'This information is used in aggregate (for example, "how many people visited the WiFi help page this month"). We do not use it to identify you, and we do not send your name, phone number or messages to Google Analytics. Google Analytics does not store full IP addresses.',
+          'Google Analytics uses cookies — small files stored in your browser (such as _ga and _ga_*) — to recognise returning visits. Google may process this data on servers outside South Africa, under its own privacy terms (policies.google.com/privacy).',
+          'You can block or delete cookies in your browser settings, browse in a private window, or install Google\'s opt-out add-on (tools.google.com/dlpage/gaoptout). The website works normally without analytics cookies.',
+        ],
+      },
     ],
   },
 
