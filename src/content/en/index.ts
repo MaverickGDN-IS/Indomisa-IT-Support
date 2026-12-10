@@ -2,6 +2,7 @@ import { SITE_CONFIG } from '../../config/site.config';
 import { ContentBundle } from '../types';
 import { AREAS_EN } from './areas';
 import { HELP_EN } from './help';
+import { TERMS_EN } from './terms';
 import { SERVICES_EN } from './services';
 
 const brand = SITE_CONFIG.brand.name;
@@ -53,6 +54,8 @@ export const CONTENT_EN: ContentBundle = {
       serviceAreaNote: 'Serving Port Shepstone and the KZN South Coast up to Durban, inland to Ixopo, Kokstad and Matatiele, and the Eastern Cape to Port St Johns and Mthatha.',
       rights: 'All rights reserved.',
       privacy: 'Privacy policy',
+      terms: 'Terms & conditions',
+      important: 'Important',
       areaLink: (town) => `IT technician ${town}`,
       baseLabel: 'Base',
       approxDistance: (km) => `About ${km} km from Port Shepstone`,
@@ -316,5 +319,6 @@ export const CONTENT_EN: ContentBundle = {
 
   services: SERVICES_EN,
   help: HELP_EN,
+  terms: TERMS_EN,
   areas: AREAS_EN,
 };

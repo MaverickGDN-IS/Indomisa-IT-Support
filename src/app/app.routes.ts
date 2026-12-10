@@ -8,7 +8,7 @@ import { HomePage } from './pages/home.page';
 import { NotFoundPage } from './pages/not-found.page';
 import { ServiceDetailPage } from './pages/service-detail.page';
 import { ServicesPage } from './pages/services.page';
-import { AboutPage, ContactPage, FaqPage, PrivacyPage } from './pages/simple-pages';
+import { AboutPage, ContactPage, FaqPage, PrivacyPage, TermsPage } from './pages/simple-pages';
 
 /**
  * Same page tree per language. English lives at the root, isiZulu under /zu.
@@ -28,6 +28,7 @@ function pages(lang: Lang): Routes {
     { path: 'contact', component: ContactPage, data: { lang } },
     { path: 'faq', component: FaqPage, data: { lang } },
     { path: 'privacy', component: PrivacyPage, data: { lang } },
+    { path: 'terms', component: TermsPage, data: { lang } },
   ];
 }
 

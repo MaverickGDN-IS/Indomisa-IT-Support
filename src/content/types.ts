@@ -115,6 +115,8 @@ export interface UiCopy {
     serviceAreaNote: string;
     rights: string;
     privacy: string;
+    terms: string;
+    important: string;
     approxDistance: (km: number) => string;
     /** Keyword anchor text for area links, e.g. "IT technician Margate". */
     areaLink: (town: string) => string;
@@ -222,6 +224,13 @@ export interface HelpCopy {
   whatsapp: string;
 }
 
+/** Terms & Conditions: numbered sections; `important` ones are highlighted. */
+export interface TermsCopy extends PageCopy {
+  /** Shown above the terms, e.g. "available in English only" on the isiZulu page. */
+  notice?: string;
+  sections: { heading: string; body: string[]; list?: string[]; important?: boolean }[];
+}
+
 export interface AreaPageTemplates {
   metaTitle: (town: string) => string;
   metaDescription: (town: string, province: Province) => string;
@@ -241,6 +250,7 @@ export interface ContentBundle {
   privacy: PageCopy & { sections: { heading: string; body: string[] }[] };
   areaTemplates: AreaPageTemplates;
   helpIndex: PageCopy;
+  terms: TermsCopy;
   help: Record<HelpSlug, HelpCopy>;
   services: Record<ServiceSlug, ServiceCopy>;
   areas: Record<AreaSlug, AreaCopy>;

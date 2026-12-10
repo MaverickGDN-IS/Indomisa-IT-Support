@@ -52,9 +52,9 @@ TypeScript makes sure both languages have copy for every service and area. If yo
 2. Change `theme` colours and fonts in `site.config.ts`. They become CSS variables, so there's nothing else to edit.
 3. Update `name` and `theme_color` in `public/site.webmanifest`.
 
-## Pages generated (137)
+## Pages generated (139)
 
-For each language (`/` for English, `/zu/` for isiZulu): Home, Services, 14 service pages, Areas, 38 area pages (36 route towns, Durban metro and the Ugu District page), Help, 8 help pages for everyday problems ("WiFi not working", "slow internet"…), About, Contact, FAQ and Privacy. There is also one 404 page.
+For each language (`/` for English, `/zu/` for isiZulu): Home, Services, 14 service pages, Areas, 38 area pages (36 route towns, Durban metro and the Ugu District page), Help, 8 help pages for everyday problems ("WiFi not working", "slow internet"…), About, Contact, FAQ, Privacy and Terms & Conditions (/terms — linked from quotes and invoices; English is binding, /zu/terms shows it with a notice and is noindex). There is also one 404 page.
 
 ## SEO built in
 

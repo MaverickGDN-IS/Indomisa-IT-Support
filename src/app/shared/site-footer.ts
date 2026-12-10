@@ -72,7 +72,7 @@ const FOOTER_AREAS: AreaSlug[] = ['port-shepstone', 'margate', 'ixopo', 'kokstad
       </div>
       <div class="container site-footer__bottom">
         <p>© {{ year }} {{ c.brand.legalName }}. {{ ui().common.rights }}</p>
-        <p><a [routerLink]="l('/privacy')">{{ ui().common.privacy }}</a></p>
+        <p><a [routerLink]="l('/terms')">{{ ui().common.terms }}</a> · <a [routerLink]="l('/privacy')">{{ ui().common.privacy }}</a></p>
       </div>
     </footer>
   `,

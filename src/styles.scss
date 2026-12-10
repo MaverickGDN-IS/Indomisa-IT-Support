@@ -323,6 +323,18 @@ main:focus { outline: none; }
 .faq__a p { color: var(--c-text-muted); font-size: 15px; margin: 0; }
 
 .prose h2 { margin-top: 1.6em; font-size: 30px; }
+
+/* Terms & conditions: numbered cards, important clauses flagged */
+.terms-notice { padding: 14px 18px; background: var(--c-acc-soft); color: var(--c-acc-text); font-weight: 600; margin-bottom: 24px; }
+.terms { list-style: none; counter-reset: term; padding: 0; margin: 0 0 24px; display: grid; gap: 14px; }
+.terms__item { counter-increment: term; padding: 20px 24px; background: var(--c-card); border: 1px solid var(--c-border); box-shadow: var(--shadow-card); }
+.terms__item--important { border-left: 5px solid var(--c-accent); }
+.terms__heading { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 22px; margin: 0 0 8px; }
+.terms__heading::before { content: counter(term) "."; color: var(--c-acc-text); }
+.terms__tag { font-family: var(--font-body); font-weight: 600; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 3px 8px; background: var(--c-accent); color: var(--c-primary-contrast); }
+.terms__item p { color: var(--c-text-muted); margin: 0 0 8px; }
+.terms__item p:last-child { margin-bottom: 0; }
+.terms__item ul { margin: 4px 0 0; padding-left: 20px; color: var(--c-text-muted); }
 .prose p { color: var(--c-text-muted); }
 
 /* --------------------------------------------------------------- CTA box */

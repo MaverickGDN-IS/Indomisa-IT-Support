@@ -1,6 +1,7 @@
 import { SITE_CONFIG } from '../../config/site.config';
 import { ContentBundle } from '../types';
 import { AREAS_ZU } from './areas';
+import { TERMS_EN } from '../en/terms';
 import { HELP_ZU } from './help';
 import { SERVICES_ZU } from './services';
 
@@ -61,6 +62,8 @@ export const CONTENT_ZU: ContentBundle = {
       serviceAreaNote: 'Sisebenzela iPort Shepstone neNingizimu Ugu lwe-KZN kuze kube seTheku, ngaphakathi kuya eXopo, eKokstad naseMatatiele, naseMpumalanga Kapa kuya ePort St Johns naseMthatha.', // REVIEW
       rights: 'Wonke amalungelo agodliwe.',
       privacy: 'Inqubomgomo yobumfihlo',
+      terms: 'Imigomo nemibandela', // REVIEW
+      important: 'Kubalulekile', // REVIEW
       // REVIEW (native speaker): area link anchor text + base label
       areaLink: (town) => `Uchwepheshe we-IT ${loc(town)}`,
       baseLabel: 'Isizinda',
@@ -307,5 +310,12 @@ export const CONTENT_ZU: ContentBundle = {
 
   services: SERVICES_ZU,
   help: HELP_ZU,
+  // Terms stay in English (the binding version); the isiZulu page shows them with this notice.
+  terms: {
+    ...TERMS_EN,
+    metaTitle: `Imigomo Nemibandela | ${brand}`,
+    h1: 'Imigomo Nemibandela', // REVIEW
+    notice: 'Le migomo itholakala ngesiNgisi kuphela. Uma unemibuzo, sicela uxhumane nathi ngaphambi kokwamukela ikhotheshini.', // REVIEW
+  },
   areas: AREAS_ZU,
 };

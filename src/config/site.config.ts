@@ -30,6 +30,8 @@ export interface SiteConfig {
     name: string;
     /** Registered company name (privacy policy / footer). */
     legalName: string;
+    /** CIPC company registration number, e.g. "2024/123456/07". Shown in the terms when set. */
+    registrationNumber: string;
     tagline: { en: string; zu: string };
     /** Paths are relative to /public. Set `logo` to null to fall back to a text wordmark. */
     logo: string | null;
@@ -134,6 +136,7 @@ export const SITE_CONFIG: SiteConfig = {
   brand: {
     name: 'Indomisa IT Solutions', // must match the Google Business Profile name exactly
     legalName: 'Indomisa IT Solutions (Pty) Ltd', // registered company name (confirmed)
+    registrationNumber: '', // TODO: add the CIPC registration number
     tagline: {
       en: 'Fibre, Wi-Fi, CCTV & IT technicians on the KZN South Coast',
       zu: 'Ochwepheshe be-Fibre, Wi-Fi, CCTV ne-IT eNingizimu Ugu lwe-KZN',

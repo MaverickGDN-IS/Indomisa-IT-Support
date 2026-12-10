@@ -1,5 +1,5 @@
 import { ChangeDetectionStrategy, Component, computed, effect, inject, input } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { map } from 'rxjs';
 import { SITE_CONFIG } from '../../config/site.config';
@@ -205,6 +205,61 @@ export class PrivacyPage {
     effect(() => {
       const p = this.c().privacy;
       seo.update({ lang: this.lang(), path: '/privacy', title: p.metaTitle, description: p.metaDescription });
+    });
+  }
+}
+
+/** /terms — terms & conditions for quotes, invoices and services (English is binding). */
+@Component({
+  selector: 'app-terms-page',
+  changeDetection: ChangeDetectionStrategy.OnPush,
+  imports: [Breadcrumbs, RouterLink],
+  template: `
+    @let p = c().terms; @let ui = c().ui;
+    <section class="dark page-hero">
+      <div class="container container--narrow">
+        <app-breadcrumbs [items]="crumbs()" />
+        <h1>{{ p.h1 }}</h1>
+        @for (para of p.intro; track $index) { <p class="lead">{{ para }}</p> }
+      </div>
+    </section>
+    <section class="section">
+      <div class="container container--narrow">
+        @if (p.notice) { <p class="terms-notice">{{ p.notice }}</p> }
+        <ol class="terms" [attr.lang]="lang() === 'zu' ? 'en' : null">
+          @for (s of p.sections; track s.heading) {
+            <li class="terms__item" [class.terms__item--important]="s.important">
+              <h2 class="terms__heading">
+                {{ s.heading }}
+                @if (s.important) { <span class="terms__tag">{{ ui.common.important }}</span> }
+              </h2>
+              @for (para of s.body; track $index) { <p>{{ para }}</p> }
+              @if (s.list) {
+                <ul>@for (li of s.list; track li) { <li>{{ li }}</li> }</ul>
+              }
+            </li>
+          }
+        </ol>
+        <p class="muted small">
+          <a [routerLink]="privacyHref()">{{ ui.common.privacy }}</a> ·
+          {{ cfg.brand.legalName }} · {{ cfg.contact.email }} · {{ cfg.contact.phoneDisplay }}
+        </p>
+      </div>
+    </section>
+  `,
+})
+export class TermsPage {
+  readonly lang = input.required<Lang>();
+  protected readonly cfg = SITE_CONFIG;
+  protected readonly c = computed(() => getContent(this.lang()));
+  protected readonly crumbs = computed(() => crumbs(this.lang(), this.c().terms.h1));
+  protected readonly privacyHref = computed(() => link(this.lang(), '/privacy'));
+  constructor() {
+    const seo = inject(SeoService);
+    effect(() => {
+      const p = this.c().terms;
+      // The isiZulu page repeats the English terms, so keep it out of search results.
+      seo.update({ lang: this.lang(), path: '/terms', title: p.metaTitle, description: p.metaDescription, noindex: this.lang() === 'zu' });
     });
   }
 }
