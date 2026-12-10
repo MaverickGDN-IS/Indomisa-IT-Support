@@ -136,7 +136,7 @@ export const SITE_CONFIG: SiteConfig = {
   brand: {
     name: 'Indomisa IT Solutions', // must match the Google Business Profile name exactly
     legalName: 'Indomisa IT Solutions (Pty) Ltd', // registered company name (confirmed)
-    registrationNumber: '', // TODO: add the CIPC registration number
+    registrationNumber: '2026/955334/07', // CIPC registration number
     tagline: {
       en: 'Fibre, Wi-Fi, CCTV & IT technicians on the KZN South Coast',
       zu: 'Ochwepheshe be-Fibre, Wi-Fi, CCTV ne-IT eNingizimu Ugu lwe-KZN',
