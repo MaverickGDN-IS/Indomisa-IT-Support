@@ -133,7 +133,7 @@ export const SITE_CONFIG: SiteConfig = {
 
   brand: {
     name: 'Indomisa IT Solutions', // must match the Google Business Profile name exactly
-    legalName: 'Indomisa IT Solutions', // registered name (confirmed)
+    legalName: 'Indomisa IT Solutions (Pty) Ltd', // registered company name (confirmed)
     tagline: {
       en: 'Fibre, Wi-Fi, CCTV & IT technicians on the KZN South Coast',
       zu: 'Ochwepheshe be-Fibre, Wi-Fi, CCTV ne-IT eNingizimu Ugu lwe-KZN',
