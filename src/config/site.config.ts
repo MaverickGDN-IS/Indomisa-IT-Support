@@ -132,8 +132,8 @@ export const SITE_CONFIG: SiteConfig = {
   hideFromSearch: false,
 
   brand: {
-    name: 'Indomisa IT Support', // TODO: confirm trading name (must match Google Business Profile)
-    legalName: 'Indomisa IT Support (Pty) Ltd', // TODO
+    name: 'Indomisa IT Solutions', // must match the Google Business Profile name exactly
+    legalName: 'Indomisa IT Solutions', // TODO: registered name if different (e.g. add "(Pty) Ltd")
     tagline: {
       en: 'Fibre, Wi-Fi, CCTV & IT technicians on the KZN South Coast',
       zu: 'Ochwepheshe be-Fibre, Wi-Fi, CCTV ne-IT eNingizimu Ugu lwe-KZN',

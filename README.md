@@ -1,4 +1,6 @@
-# Indomisa IT Support — website
+# Indomisa IT Solutions — website
+
+Live at https://indomisaitsupport.co.za (the domain keeps the original name; the business trades as Indomisa IT Solutions).
 
 An SEO-first, statically prerendered Angular 22 website for an IT and technician business in Port Shepstone, KZN. It targets local searches across the South Coast and the Ugu District, in English and isiZulu.
 
