@@ -346,13 +346,6 @@ main:focus { outline: none; }
 .tech-section-title { margin-top: 8px; }
 .tech-skills { display: grid; gap: 22px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 1024px) { .tech-skills { grid-template-columns: 1fr; } }
-.tech-timeline { list-style: none; margin: 0 0 48px; padding: 0; display: grid; gap: 14px; }
-.tech-timeline__item { padding: 20px 24px; background: var(--c-card); border: 1px solid var(--c-border); border-left: 4px solid var(--c-accent); box-shadow: var(--shadow-card); }
-.tech-timeline__head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-.tech-timeline__head h3 { margin: 0; font-size: 21px; }
-.tech-timeline__org { color: var(--c-acc-text); }
-.tech-timeline__period { font-size: 13px; font-weight: 600; color: var(--c-text-muted); white-space: nowrap; }
-.tech-timeline__item ul { margin: 10px 0 0; padding-left: 20px; color: var(--c-text-muted); }
 
 /* Terms & conditions: numbered cards, important clauses flagged */
 .terms-notice { padding: 14px 18px; background: var(--c-acc-soft); color: var(--c-acc-text); font-weight: 600; margin-bottom: 24px; }

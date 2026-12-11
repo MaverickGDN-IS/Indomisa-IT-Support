@@ -29,7 +29,7 @@ export const TECHNICIAN_ZU: TechnicianCopy = {
       group: 'Amanethiwekhi',
       items: [
         'Ama-switch e-Cisco Meraki nokulungiselelwa kwemishini ye-Cisco',
-        'Ukulungiselelwa kwama-router (Cisco, FastNet, TP-Link)',
+        'Ukulungiselelwa kwama-router (Cisco, TP-Link nama-router abahlinzeki)',
         'Amakhabethe enethiwekhi, i-patching nokufakwa kwama-switch angama-port angu-28',
         'Izintambo ezihlelekile ophahleni nasemakamelweni amaseva',
         'Ukucindezela i-RJ45 nokuhlola izintambo',
@@ -53,41 +53,6 @@ export const TECHNICIAN_ZU: TechnicianCopy = {
         'Ukufakwa nokulungiselelwa kwamakhamera e-CCTV e-PoE',
         'Ukufakwa kwezinto zekhaya elihlakaniphile njengama-smart switch',
         'Usizo endaweni uma isayithi lingaxhumekile',
-      ],
-    },
-  ],
-  experienceHeading: 'Isipiliyoni',
-  experience: [
-    {
-      role: 'Uchwepheshe Wasensimini Onenkontileka',
-      org: 'BCX FastNet',
-      period: '2025 – manje',
-      points: [
-        'Ukufaka nokulungiselela ama-switch e-Cisco Meraki esitolo sokudla sikazwelonke',
-        'Ukufakwa kwama-router, i-Wi-Fi nama-access point; ukushintshela ku-fibre nokuhlola isiginali',
-        'Izintambo zenethiwekhi emakhabetheni nasemakamelweni amaseva; ukulungiselelwa kwe-VSAT nama-router e-FastNet',
-        'Usizo endaweni ezindaweni ezingaxhumekile',
-      ],
-    },
-    {
-      role: 'Uchwepheshe Wasensimini Onenkontileka',
-      org: 'Metacom',
-      period: '2021 – manje',
-      points: [
-        'Ukufakwa kwamakhabethe enethiwekhi ne-patching ezitolo zikazwelonke eNingizimu Ugu lwe-KZN',
-        'Ukufakwa kwama-router, i-Wi-Fi nama-access point; ukushintshela ku-fibre nokuhlola isiginali',
-        'Izintambo zenethiwekhi ne-VSAT ezindaweni ze-ATM zamabhange; ukulungiselelwa kwe-VSAT nama-router',
-        'Ukufakwa kwamakhamera e-CCTV e-PoE; usizo endaweni emadolobheni aseduze',
-      ],
-    },
-    {
-      role: 'Uchwepheshe Wasensimini',
-      org: 'Izingcingo zasekhaya ezizimele',
-      period: 'Kuyaqhubeka',
-      points: [
-        'Ama-access point aphahleni ukuze i-Wi-Fi ifinyelele indlu yonke',
-        'Ukulungiselelwa nokusetha ama-router asekhaya',
-        'Ukufakwa kwezinto zekhaya elihlakaniphile njengama-smart switch',
       ],
     },
   ],

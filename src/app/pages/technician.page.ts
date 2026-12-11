@@ -9,7 +9,7 @@ import { CtaBand } from '../shared/cta-band';
 import { Icon } from '../shared/icon';
 import { TECH_PHOTO } from '../shared/technician-card';
 
-/** /about/technician — the technician customers will meet (photo, bio, skills, experience). */
+/** /about/technician — the technician customers will meet (photo, bio, quick facts, skills). */
 @Component({
   selector: 'app-technician-page',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -60,20 +60,7 @@ import { TECH_PHOTO } from '../shared/technician-card';
 
     <section class="section section--alt">
       <div class="container container--narrow">
-        <h2>{{ t.experienceHeading }}</h2>
-        <ol class="tech-timeline">
-          @for (e of t.experience; track e.org) {
-            <li class="tech-timeline__item">
-              <div class="tech-timeline__head">
-                <h3>{{ e.role }} <span class="tech-timeline__org">· {{ e.org }}</span></h3>
-                <span class="tech-timeline__period">{{ e.period }}</span>
-              </div>
-              <ul>@for (p of e.points; track p) { <li>{{ p }}</li> }</ul>
-            </li>
-          }
-        </ol>
-
-        <h2 class="tech-section-title">{{ t.extrasHeading }}</h2>
+        <h2>{{ t.extrasHeading }}</h2>
         <ul class="ticks">
           @for (x of t.extras; track x) { <li><app-icon name="check" [size]="18" />{{ x }}</li> }
         </ul>

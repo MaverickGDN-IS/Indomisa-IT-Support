@@ -4,9 +4,8 @@ import { TechnicianCopy } from '../types';
 const brand = SITE_CONFIG.brand.name;
 
 /**
- * Technician profile, from Yakish-Lee Devnarain's CV. Personal phone/email and references
- * are deliberately NOT published. Client brands from contract work (Pepkor, Capitec, Spar,
- * Bargain Books, Hungry Lion) are described generically — confirm before naming them.
+ * Technician profile, from Yakish-Lee Devnarain's CV. Skills only: no employer or client
+ * names (owner's request), and no personal phone/email or references.
  */
 export const TECHNICIAN_EN: TechnicianCopy = {
   metaTitle: `Yakish-Lee Devnarain | Field Technician | ${brand}`,
@@ -33,7 +32,7 @@ export const TECHNICIAN_EN: TechnicianCopy = {
       group: 'Networking',
       items: [
         'Cisco Meraki switches and Cisco device configuration',
-        'Router configuration (Cisco, FastNet, TP-Link)',
+        'Router configuration (Cisco, TP-Link and ISP routers)',
         'Network cabinets, patching and 28-port switch deployment',
         'Structured cabling through ceilings and server rooms',
         'RJ45 crimping and cable testing',
@@ -57,41 +56,6 @@ export const TECHNICIAN_EN: TechnicianCopy = {
         'PoE CCTV camera installation and configuration',
         'Smart home installs such as smart switches',
         'On-site support when a site is offline',
-      ],
-    },
-  ],
-  experienceHeading: 'Experience',
-  experience: [
-    {
-      role: 'Contracted Field Technician',
-      org: 'BCX FastNet',
-      period: '2025 – present',
-      points: [
-        'Installing and configuring Cisco Meraki switches for a national grocery retailer',
-        'Router, Wi-Fi and access point installations; fibre cutovers and signal investigations',
-        'Network cabling in cabinets and server rooms; VSAT and FastNet router configuration',
-        'On-site support for offline sites',
-      ],
-    },
-    {
-      role: 'Contracted Field Technician',
-      org: 'Metacom',
-      period: '2021 – present',
-      points: [
-        'Network cabinet installation and patching in national retail chain stores across the KZN South Coast',
-        'Router, Wi-Fi and access point installations; fibre cutovers and signal investigations',
-        'Network and VSAT cabling for bank ATM sites; VSAT and router configuration',
-        'PoE CCTV camera installation; on-site offline support in surrounding towns',
-      ],
-    },
-    {
-      role: 'Field Technician',
-      org: 'Private house calls',
-      period: 'Ongoing',
-      points: [
-        'Ceiling-mounted access points for whole-home Wi-Fi',
-        'Household router configuration and setup',
-        'Smart home installations such as smart switches',
       ],
     },
   ],

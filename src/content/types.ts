@@ -239,8 +239,6 @@ export interface TechnicianCopy {
   facts: { value: string; label: string }[];
   skillsHeading: string;
   skills: { group: string; items: string[] }[];
-  experienceHeading: string;
-  experience: { role: string; org: string; period: string; points: string[] }[];
   extrasHeading: string;
   extras: string[];
   ctaHeading: string;
