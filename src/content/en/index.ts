@@ -2,6 +2,7 @@ import { SITE_CONFIG } from '../../config/site.config';
 import { ContentBundle } from '../types';
 import { AREAS_EN } from './areas';
 import { HELP_EN } from './help';
+import { TECHNICIAN_EN } from './technician';
 import { TERMS_EN } from './terms';
 import { SERVICES_EN } from './services';
 
@@ -320,5 +321,6 @@ export const CONTENT_EN: ContentBundle = {
   services: SERVICES_EN,
   help: HELP_EN,
   terms: TERMS_EN,
+  technician: TECHNICIAN_EN,
   areas: AREAS_EN,
 };

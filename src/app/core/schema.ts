@@ -110,3 +110,19 @@ export function serviceSchema(lang: Lang, slug: string, s: ServiceCopy, area?: A
     inLanguage: HREFLANG[lang],
   };
 }
+
+/** Person node for the technician profile, linked to the business. */
+export function personSchema(lang: Lang, p: { name: string; role: string; skills: string[]; image: string; path: string }): object {
+  return {
+    '@type': 'Person',
+    '@id': `${SITE_CONFIG.siteUrl}/#technician`,
+    name: p.name,
+    jobTitle: p.role,
+    image: `${SITE_CONFIG.siteUrl}/${p.image}`,
+    url: absoluteUrl(lang, p.path),
+    worksFor: { '@id': BIZ_ID },
+    knowsAbout: p.skills,
+    knowsLanguage: 'en',
+    homeLocation: { '@type': 'Place', name: 'Shelly Beach, KwaZulu-Natal' },
+  };
+}

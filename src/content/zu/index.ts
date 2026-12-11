@@ -3,6 +3,7 @@ import { ContentBundle } from '../types';
 import { AREAS_ZU } from './areas';
 import { TERMS_EN } from '../en/terms';
 import { HELP_ZU } from './help';
+import { TECHNICIAN_ZU } from './technician';
 import { SERVICES_ZU } from './services';
 
 const brand = SITE_CONFIG.brand.name;
@@ -310,6 +311,7 @@ export const CONTENT_ZU: ContentBundle = {
 
   services: SERVICES_ZU,
   help: HELP_ZU,
+  technician: TECHNICIAN_ZU,
   // Terms stay in English (the binding version); the isiZulu page shows them with this notice.
   terms: {
     ...TERMS_EN,

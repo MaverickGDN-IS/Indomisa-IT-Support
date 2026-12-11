@@ -5,6 +5,7 @@ import { AreasPage } from './pages/areas.page';
 import { HelpDetailPage } from './pages/help-detail.page';
 import { HelpPage } from './pages/help.page';
 import { HomePage } from './pages/home.page';
+import { TechnicianPage } from './pages/technician.page';
 import { NotFoundPage } from './pages/not-found.page';
 import { ServiceDetailPage } from './pages/service-detail.page';
 import { ServicesPage } from './pages/services.page';
@@ -25,6 +26,7 @@ function pages(lang: Lang): Routes {
     { path: 'help', component: HelpPage, data: { lang } },
     { path: 'help/:slug', component: HelpDetailPage, data: { lang } },
     { path: 'about', component: AboutPage, data: { lang } },
+    { path: 'about/technician', component: TechnicianPage, data: { lang } },
     { path: 'contact', component: ContactPage, data: { lang } },
     { path: 'faq', component: FaqPage, data: { lang } },
     { path: 'privacy', component: PrivacyPage, data: { lang } },

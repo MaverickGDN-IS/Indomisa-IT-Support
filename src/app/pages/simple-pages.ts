@@ -13,6 +13,7 @@ import { ContactForm } from '../shared/contact-form';
 import { CtaBand } from '../shared/cta-band';
 import { FaqList } from '../shared/faq-list';
 import { Icon } from '../shared/icon';
+import { TechnicianCard } from '../shared/technician-card';
 
 function crumbs(lang: Lang, name: string) {
   return [{ name: getContent(lang).ui.common.breadcrumbHome, href: link(lang, '/') }, { name }];
@@ -26,7 +27,7 @@ function crumbSchema(lang: Lang, name: string, path: string) {
 @Component({
   selector: 'app-about-page',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [Breadcrumbs, AreaList, CtaBand],
+  imports: [Breadcrumbs, AreaList, CtaBand, TechnicianCard],
   template: `
     @let p = c().about;
     <section class="dark page-hero">
@@ -45,6 +46,9 @@ function crumbSchema(lang: Lang, name: string, path: string) {
       </div>
     </section>
     <section class="section section--alt">
+      <div class="container"><app-technician-card [lang]="lang()" /></div>
+    </section>
+    <section class="section">
       <div class="container"><h2>{{ c().ui.common.areasWeServe }}</h2><app-area-list [lang]="lang()" /></div>
     </section>
     <app-cta-band />

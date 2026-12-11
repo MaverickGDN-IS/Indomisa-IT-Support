@@ -14,7 +14,7 @@ export interface SeoData {
   /** Extra JSON-LD nodes for this page (merged into one @graph with the business node). */
   schema?: object[];
   noindex?: boolean;
-  ogType?: 'website' | 'article';
+  ogType?: 'website' | 'article' | 'profile';
 }
 
 const OG_LOCALE: Record<Lang, string> = { en: 'en_ZA', zu: 'zu_ZA' };

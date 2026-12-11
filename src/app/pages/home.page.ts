@@ -11,12 +11,13 @@ import { CtaBand } from '../shared/cta-band';
 import { FaqList } from '../shared/faq-list';
 import { HelpGrid } from '../shared/help-grid';
 import { Icon } from '../shared/icon';
+import { TechnicianCard } from '../shared/technician-card';
 import { ServiceGrid } from '../shared/service-grid';
 
 @Component({
   selector: 'app-home-page',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, Icon, ServiceGrid, HelpGrid, AreaList, FaqList, CtaBand],
+  imports: [RouterLink, Icon, ServiceGrid, HelpGrid, AreaList, FaqList, CtaBand, TechnicianCard],
   template: `
     @let h = c().home; @let ui = c().ui;
     <section class="hero dark">
@@ -127,6 +128,10 @@ import { ServiceGrid } from '../shared/service-grid';
     </section>
 
     <section class="section section--alt">
+      <div class="container"><app-technician-card [lang]="lang()" /></div>
+    </section>
+
+    <section class="section">
       <div class="container faq-split">
         <div class="faq-split__aside">
           <p class="kicker">{{ ui.nav.faq }}</p>

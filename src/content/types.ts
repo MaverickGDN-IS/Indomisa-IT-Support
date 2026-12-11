@@ -224,6 +224,29 @@ export interface HelpCopy {
   whatsapp: string;
 }
 
+/** "Meet your technician" page (/about/technician) and the cards that link to it. */
+export interface TechnicianCopy {
+  metaTitle: string;
+  metaDescription: string;
+  name: string;
+  role: string;
+  /** Short line for cards on the home and About pages. */
+  cardText: string;
+  cardLink: string;
+  kicker: string;
+  bio: string[];
+  /** Quick facts shown as stat tiles. */
+  facts: { value: string; label: string }[];
+  skillsHeading: string;
+  skills: { group: string; items: string[] }[];
+  experienceHeading: string;
+  experience: { role: string; org: string; period: string; points: string[] }[];
+  extrasHeading: string;
+  extras: string[];
+  ctaHeading: string;
+  ctaText: string;
+}
+
 /** Terms & Conditions: numbered sections; `important` ones are highlighted. */
 export interface TermsCopy extends PageCopy {
   /** Shown above the terms, e.g. "available in English only" on the isiZulu page. */
@@ -251,6 +274,7 @@ export interface ContentBundle {
   areaTemplates: AreaPageTemplates;
   helpIndex: PageCopy;
   terms: TermsCopy;
+  technician: TechnicianCopy;
   help: Record<HelpSlug, HelpCopy>;
   services: Record<ServiceSlug, ServiceCopy>;
   areas: Record<AreaSlug, AreaCopy>;
