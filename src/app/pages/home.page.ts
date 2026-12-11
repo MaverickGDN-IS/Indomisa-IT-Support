@@ -195,7 +195,7 @@ export class HomePage {
     });
   }
 
-  /** Finder: area (+ service anchor) → area page; service only → service page; neither → all services. */
+  /** Finder: area → area page (opens at the top); service only → service page; neither → all services. */
   protected find(event: Event) {
     event.preventDefault();
     const data = new FormData(event.target as HTMLFormElement);
@@ -203,7 +203,7 @@ export class HomePage {
     const area = String(data.get('area') ?? '');
     track('finder_submit', { service: service || '(none)', area: area || '(none)' });
     const url = area
-      ? this.l(`/areas/${area}`) + (service ? `#${service}` : '')
+      ? this.l(`/areas/${area}`)
       : service
         ? this.l(`/services/${service}`)
         : this.l('/services');
